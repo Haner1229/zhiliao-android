@@ -1,0 +1,1734 @@
+A1-0001	hello	你好	Hello
+A1-0002	hi	嗨；你好	Hello there
+A1-0004	goodbye	再见	Bye
+A1-0005	bye	拜拜	Bye bye
+A1-0006	see you	回头见	See you later
+A1-0007	see you later	回头见	See you later
+A1-0008	see you soon	回头见	See you later
+A1-0009	good morning	早上好	Good morning
+A1-0010	good afternoon	下午好	Good Afternoon
+A1-0011	good evening	晚上好	Good evening
+A1-0012	good night	晚安	Good night, honey
+A1-0013	how are you	你好吗	Ni hao
+A1-0014	how's it going	最近怎么样	How are you keeping?
+A1-0015	what's up	怎么了；近况如何	What's up? How are things going?
+A1-0016	not much	没什么	Nothing
+A1-0017	I'm fine	我很好	I'm good
+A1-0020	thank you	谢谢你	Thank you
+A1-0021	thank you very much	非常感谢	Thank you very much
+A1-0022	thanks a lot	非常感谢	Thank you very much
+A1-0023	you're welcome	不客气	You're welcome
+A1-0026	I'm sorry	对不起	Sorry
+A1-0027	excuse me	打扰一下；借过	Excuse me
+A1-0034	nice to meet you	很高兴认识你	Nice to meet you
+A1-0035	nice to see you	很高兴见到你	nice to meet you
+A1-0036	long time no see	好久不见	Long time no see
+A1-0037	take care	保重	take care
+A1-0038	have a good day	祝你有美好的一天	Have a great day
+A1-0039	have a nice weekend	周末愉快	Have a good weekend
+A1-0074	so	所以	So
+A1-0142	now	现在	Now
+A1-0175	what time	几点	what time
+A1-0181	parent	父（母）亲	Parent
+A1-0182	parents	父母	Parents
+A1-0187	child	孩子	Child*
+A1-0188	children	孩子们	Children Of
+A1-0242	I'd like	我想要	I want this
+A1-0243	I want	我想要	I want this
+A1-0244	can I have	能给我…吗	Could you give me..
+A1-0245	help yourself	请自便	Help yourself
+A1-0246	enjoy your meal	用餐愉快	Enjoy your meal
+A1-0248	a cup of	一杯	cup
+A1-0249	a glass of	一杯（玻璃杯）	One cup (glass)
+A1-0250	a bottle of	一瓶	a bottle
+A1-0270	foot	脚	FEET
+A1-0271	feet	脚（复数）	Feet (plural)
+A1-0301	take off	脱下	Take off
+A1-0311	living room	客厅	Living room
+A1-0333	book	书	B
+A1-0347	answer	回答；答案	answer answers
+A1-0366	salary	薪水	Salary
+A1-0369	schedule	日程	AGENDA
+A1-0370	shop	商店	Woo44Commerce
+A1-0371	store	商店	Woo44Commerce
+A1-0376	pay	付款	Making a payment
+A1-0387	try on	试穿	try on}
+A1-0388	how much	多少钱	how much money
+A1-0389	can I help you	需要帮忙吗	Needs help ma
+A1-0390	I'm just looking	我随便看看	I'm just browsing
+A1-0391	here you are	给你	Yeah, there you are
+A1-0392	a bargain	便宜货	cheap goods
+A1-0411	right	右	Right
+A1-0417	get on	上车	get on
+A1-0418	get off	下车	Get off the car now
+A1-0419	take a taxi	打车	Take a taxi
+A1-0420	where is	在哪里	Where
+A1-0421	turn left	左转	Turn Left
+A1-0422	turn right	右转	Turn right.}
+A1-0423	traffic light	红绿灯	traffic-Light
+A1-0435	cloud	云	Cloud
+A1-0470	wake up	醒来	Awake
+A1-0471	get up	起床	Rise and shine
+A1-0498	like	喜欢	Love
+A1-0513	difficult	困难的	Difficult
+A1-0514	hard	难的；硬的	Difficult; hard
+A1-0537	next to	在…旁边	Next tosomething
+A1-0540	in front of	在…前面	In front of..
+A1-0541	far from	远离	Turn away
+A1-0552	never mind	没关系	It's okay
+A1-0553	can you help me	能帮我吗	Can you help me?
+A1-0555	let's go	我们走吧	Let's move!
+A1-0556	wait a moment	等一下	Wait a minute
+A1-0557	hurry up	快点	Come on
+A1-0558	be careful	小心	CAUTION
+A1-0559	good luck	祝你好运	wish you good luck
+A1-0561	happy birthday	生日快乐	Happy Birth Day
+A1-0562	I don't know	我不知道	I have no idea
+A1-0563	I don't understand	我不明白	I don&apos;t understand
+A1-0564	say again	再说一遍	Say it again
+A1-0565	speak slowly	说慢一点	speak slowly
+A1-0566	what does it mean	这是什么意思	What does that mean?
+A1-0567	how do you say	怎么说	What’s it say?
+A1-0568	I'm sorry, I'm late	抱歉我迟到了	Sorry I'm late
+A1-0570	have fun	玩得开心	Have fun
+A2-0576	shopping cart	购物车	Cart
+A2-0584	online shopping	网购	online shopping
+A2-0590	in stock	有货	In Stock
+A2-0591	out of stock	缺货	Out of stock
+A2-0592	on sale	打折中	Sale!
+A2-0593	for sale	出售	Sell
+A2-0597	style	款式	The styles
+A2-0598	fashion	时尚	Stylish
+A2-0607	Can I try this on?	我能试穿这个吗？	Can I try this on?
+A2-0608	Do you have this in a bigger size?	这个有大一号的吗？	Do you have this in a larger size?
+A2-0609	Can I pay by card?	能刷卡吗？	Can I pay by card?
+A2-0610	I'd like a refund, please.	我想退款。	I want a refund
+A2-0611	Where is the fitting room?	试衣间在哪里？	Where is the fitting room?
+A2-0612	It's too expensive.	太贵了。	too expensive
+A2-0613	That's a good deal.	很划算。	It's a good deal
+A2-0620	single ticket	单程票	One-way
+A2-0621	round trip	往返票	Round Ticket
+A2-0622	return ticket	往返票	Round Ticket
+A2-0623	first class	头等舱	First Class Cabin
+A2-0624	economy class	经济舱	Economy Class
+A2-0625	book	预订	Booking to
+A2-0627	check in	办理登机/入住	Check-in
+A2-0628	check out	退房	check out
+A2-0634	boarding pass	登机牌	Boarding Pass
+A2-0639	on time	准时	Be on time
+A2-0641	traffic jam	堵车	Traffic congestion
+A2-0642	rush hour	高峰期	Peak period
+A2-0644	gas station	加油站	Gas Station
+A2-0651	rent a car	租车	Car rental
+A2-0652	catch a bus	赶公交	Catching the bus
+A2-0653	miss the train	错过火车	Missed the train
+A2-0654	get lost	迷路	lost the way
+A2-0655	Is this the right bus?	这是正确的公交车吗？	Is this the right bus?
+A2-0656	How long does it take?	需要多久？	How long will it take?
+A2-0667	sore throat	喉咙痛	喉咙疼
+A2-0683	patient	病人	Patient
+A2-0695	I feel sick.	我觉得不舒服。	I don't feel well
+A2-0696	I have a headache.	我头痛。	Yes, I've got a headache too
+A2-0697	What's wrong?	怎么了？	What’s wrong?&#10;Momo: What’s wrong?
+A2-0698	Take this medicine twice a day.	这药一天吃两次。	This medicine is taken twice a day
+A2-0699	You should see a doctor.	你应该去看医生。	You should see a doctor
+A2-0700	I'm allergic to…	我对…过敏。	My allergies are
+A2-0701	Get well soon.	早日康复。	Get well soon!
+A2-0705	resume	简历	RESUME
+A2-0711	raise	加薪	Improving pay
+A2-0716	task	任务	Task
+A2-0717	project	项目	Projects
+A2-0725	agenda	议程	Agenda
+A2-0741	work overtime	加班	Overtime
+A2-0742	take a day off	请假	ask offask for leave
+A2-0743	call in sick	请病假	Take sick leave
+A2-0744	be on vacation	休假	Leave
+A2-0745	attend a meeting	参加会议	Participation
+A2-0746	make a decision	做决定	Decision-making
+A2-0747	I'm in charge of…	我负责…	I'm responsible for what I say about memes
+A2-0748	Can you give me a hand?	能帮个忙吗？	Can you do me a favor?
+A2-0750	waiter	服务员	customer service personnel
+A2-0756	book a table	订位	Making a Reservation}
+A2-0778	I'd like to order.	我想点餐。	I'd like to order food
+A2-0779	What do you recommend?	你推荐什么？	What do you recommend?
+A2-0780	Could we have the bill, please?	能结账吗？	Can I check out?
+A2-0781	I'm allergic to peanuts.	我对花生过敏。	I have a peanut allergy
+A2-0782	No onions, please.	请不要放洋葱。	Please don't add onions
+A2-0783	It's too salty.	太咸了。	Salty!
+A2-0787	autumn	秋天	Autumn
+A2-0788	fall	秋天	Autumn
+A2-0791	degree	度	the
+A2-0792	freezing	冰冻的	Frozen
+A2-0804	forecast	预报	Forecast
+A2-0805	weather report	天气预报	<g id="11695">F</g><g id="11698">ORECAST OF </g><g id="11711">W</g><g id="11714">EATHER</g>
+A2-0806	It's raining.	下雨了。	Is it raining?
+A2-0807	It's snowing.	下雪了。	It was snowing
+A2-0808	It's getting cold.	天变冷了。	The weather has turned cold
+A2-0809	What's the weather like?	天气怎么样？	How's the weather?
+A2-0820	relieved	松了一口气的	Relieved
+A2-0823	shocked	震惊的	shocked
+A2-0828	curious	好奇的	Curious
+A2-0835	in a good mood	心情好	In a good mood
+A2-0836	in a bad mood	心情不好	bad mood
+A2-0837	feel like	想做	Want to do
+A2-0838	look forward to	期待	Expectations
+A2-0839	I'm so happy.	我太开心了。	I'm so happy right now!
+A2-0840	I'm really worried.	我真的很担心。	I’m really worriedsomething
+A2-0841	That makes me angry.	那让我生气。	That makes me angry
+A2-0842	Cheer up!	振作起来！	to pull oneself together
+A2-0843	Don't worry.	别担心。	Do not worry
+A2-0844	plan	计划	Schedule
+A2-0853	make a plan	制定计划	Make a plan
+A2-0854	make time	腾出时间	make time
+A2-0855	run out of time	时间不够	insufficient time
+A2-0856	in time	及时	timely
+A2-0857	ahead of time	提前	Advanced
+A2-0858	behind schedule	落后计划	Behind schedule
+A2-0859	take your time	慢慢来	Slow down
+A2-0860	in a hurry	匆忙	Hurried
+A2-0861	from time to time	不时	from time to time
+A2-0862	once in a while	偶尔	<g id="147"/>from time to time
+A2-0863	all the time	一直	continuously
+A2-0864	up to date	最新的	Newest
+A2-0865	out of date	过时的	Obsoleted
+A2-0866	I'm free tomorrow.	我明天有空。	I'm free tomorrow
+A2-0867	Are you available?	你有空吗？	Are you free?}
+A2-0868	Let's meet at 3.	我们三点见。	I'll see you at three o'clock
+A2-0869	I'm running late.	我要迟到了。	I’ll (= I will) be late
+A2-0870	Can we reschedule?	能改时间吗？	Can we reschedule?
+A2-0874	text message	短信	SMS only
+A2-0876	answer the phone	接电话	to answer the phone (= to pick up the phone when it rings)
+A2-0877	hang up	挂电话	hang up the phone
+A2-0878	call back	回电话	phone back
+A2-0879	hold on	等一下	Wait a minute
+A2-0880	put through	转接	Transfer
+A2-0883	missed call	未接来电	Missed call
+A2-0887	reply	回复	Reply
+A2-0893	Can I take a message?	要留言吗？	Would you like to leave a message?
+A2-0894	Can you call me back?	能给我回电话吗？	Can you call me back?
+A2-0895	Hold on, please.	请稍等。	Please, hold on
+A2-0896	The line is busy.	电话占线。	The phone is busy
+A2-0897	I'll call you later.	我晚点打给你。	I'll call you later
+A2-0899	block	街区	Block
+A2-0902	across from	在…对面	Oppositesomething
+A2-0903	around the corner	拐角处	Around the corner
+A2-0904	next door	隔壁	Neighbourhood
+A2-0905	on the left	在左边	on your left}
+A2-0906	on the right	在右边	On the right
+A2-0907	go straight	直走	go straight}
+A2-0908	turn around	掉头	U-turn
+A2-0909	walk past	走过	Walking by-
+A2-0910	follow	跟随	Follow
+A2-0914	Excuse me, where is…?	请问…在哪里？	Excuse mesomething Where issomething?
+A2-0915	How do I get to…?	怎么去…？	How do I get tosomething?
+A2-0916	Is it far from here?	离这里远吗？	Is it far from here?
+A2-0917	It's within walking distance.	步行可达。	Within walking distance
+A2-0918	You can't miss it.	很好找。	It's easy to find
+A2-0919	I'm lost.	我迷路了。	I've lost my way
+A2-0948	take out the trash	倒垃圾	Garbage collection
+A2-0949	do the dishes	洗碗	Dish Washing
+A2-0950	do laundry	洗衣服	Laundry
+A2-0951	make the bed	整理床铺	Make the bed
+A2-0952	I'm looking for an apartment.	我在找公寓。	I'm looking for an apartment
+A2-0953	How much is the rent?	租金多少？	How much is the rent?
+A2-0954	Is it furnished?	带家具吗？	Is it furnished?
+A2-0971	single room	单人间	One-person room
+A2-0973	twin room	双床房	Two Twins Room
+A2-0978	take pictures	拍照	Take Photo
+A2-0979	have a good time	玩得开心	Have fun
+A2-0980	go sightseeing	去观光	to go sightseeing
+A2-0981	I'd like to book a room.	我想订房。	I'd like to book a room
+A2-0982	Do you have any vacancies?	有空房吗？	Do you have any vacant rooms?
+A2-0983	How long will you stay?	你住多久？	How long are you staying?
+A2-0984	Is breakfast included?	含早餐吗？	Does it include breakfast?
+A2-1001	watch TV	看电视	Watch TV
+A2-1003	go out	出去玩	Go out and have fun
+A2-1004	stay in	待在家	Stay at home
+A2-1006	have a party	开派对	Throw a party
+A2-1007	What do you do for fun?	你平时怎么玩？	What do you usually do for fun?
+A2-1008	Do you like sports?	你喜欢运动吗？	Do you like sports?
+A2-1009	I'm into music.	我喜欢音乐。	I love music
+A2-1016	get along with	相处融洽	Get along well
+A2-1017	make friends	交朋友	To make friends
+A2-1018	keep in touch	保持联系	Staying in Touch
+A2-1019	lose touch	失去联系	Lost contact
+A2-1022	drop by	顺路拜访	Stop by on the way
+A2-1023	depend on	依靠	nestled alongside
+A2-1026	fight	打架	challenge
+A2-1033	Can I come along?	我能一起去吗？	Can I go with you?
+A2-1034	Would you like to join us?	想加入我们吗？	Want to join us?
+A2-1035	Let's keep in touch.	保持联系。	Get Connected
+A2-1036	I'm sorry for what I said.	我为我说的话道歉。	I apologize for what I said
+A2-1037	go to bed	上床睡觉	Go to bed
+A2-1038	fall asleep	睡着	Sleep
+A2-1039	get dressed	穿衣服	Getting dressed
+A2-1040	brush teeth	刷牙	Tooth brushing
+A2-1041	wash hands	洗手	Wash hands
+A2-1042	have a shower	洗澡	Bathing
+A2-1043	get ready	准备好	prepared
+A2-1044	get to	到达	ARRIVAL
+A2-1045	arrive at	到达	ARRIVAL
+A2-1046	leave for	出发去	embark
+A2-1048	go back	回去	go back
+A2-1049	look for	寻找	Search
+A2-1050	look after	照顾	take care of
+A2-1051	look at	看	seen
+A2-1052	look like	看起来像	looks like a
+A2-1053	pick up	捡起；接人	Pick up
+A2-1054	put away	收起来	Put it away
+A2-1055	put off	推迟	Leave to Defer
+A2-1056	give up	放弃	Abort
+A2-1059	turn up	调大	turn up
+A2-1060	turn down	调小；拒绝	Turn down; reject
+A2-1062	figure out	想出	Come up with
+A2-1063	carry on	继续	CONTINUE
+A2-1064	come on	加油；快点	Come on; hurry up
+A2-1065	slow down	减速	Deceleration
+A2-1066	speed up	加速	Accelerate
+A2-1067	calm down	冷静	Calm
+A2-1068	set up	建立	{0} (Build Up)
+A2-1069	clean up	清理	Cleaned
+A2-1070	throw away	扔掉	Throw Out Down
+A2-1071	run out of	用完	be out of:
+A2-1072	make a mistake	犯错	<g id="429274547">Make mistakes</g>
+A2-1073	make progress	进步	PROGRESS
+A2-1075	make a promise	承诺	Promises
+A2-1077	take a break	休息一下	TAKE A THIRTY-DAY BREAK
+A2-1078	take a risk	冒险	Risk Taking
+A2-1080	take part in	参加	Going
+A2-1082	give a hand	帮忙	lend a hand
+A2-1083	get a chance	得到机会	Get an opportunity
+A2-1084	have a look	看一看	to have a look at
+A2-1085	have a rest	休息	Istirahat
+A2-1086	keep a secret	保守秘密	Secrecy
+A2-1087	keep an eye on	留意	Help!
+A2-1088	pay attention to	注意	<g id="20"/>Note:
+A2-1089	be interested in	对…感兴趣	Interested in..
+A2-1090	be good at	擅长	good at
+A2-1091	be afraid of	害怕	scary
+A2-1092	be proud of	为…骄傲	Proud ofsomething
+A2-1093	be responsible for	对…负责	be responsible for; take the responsibility for
+A2-1094	be different from	与…不同	Different fromsomething
+A2-1095	be similar to	与…相似	Similar tosomething
+A2-1096	be full of	充满	Full
+A2-1097	be busy with	忙于	Busy with
+A2-1098	be late for	迟到	LATE
+A2-1099	in the end	最后	at the end
+A2-1100	at the beginning	开始	Getting Started
+A2-1101	by the way	顺便说	By the way
+A2-1102	on the other hand	另一方面	On the other hand
+A2-1103	as a result	结果	Results
+A2-1104	for example	例如	E.g
+A2-1105	such as	比如	like the
+A2-1106	in addition	此外	Moreover,
+A2-1107	however	然而	and
+A2-1108	although	虽然	Though
+A2-1109	unless	除非	Who has spoken and it came to pass,
+A2-1110	whether	是否	Y/N
+A2-1111	instead of	而不是	Rather than defining criteria for
+A2-1112	because of	因为	and one of the reasons that
+A2-1113	due to	由于	As a result of
+A2-1114	according to	根据	according
+A2-1115	in order to	为了	for
+B1-1117	view	看法	Views
+B1-1118	point of view	观点	point of view
+B1-1125	in my opinion	在我看来	In my opinion..
+B1-1126	as far as I'm concerned	就我而言	Mine says,
+B1-1127	from my point of view	从我的角度看	From my perspective
+B1-1128	it seems to me	在我看来	In my opinion..
+B1-1129	I reckon	我认为	And I actually think that tools like Looker
+B1-1130	I suppose	我想	I don't think she'd
+B1-1131	I guess	我猜	Guess
+B1-1132	I'd say	我会说	I will say,
+B1-1133	that's true	那是真的	And that’s really
+B1-1134	I see your point	我明白你的意思	I know what you mean
+B1-1135	I'm not sure about that	我不太确定	I'm not quite sure..
+B1-1136	I couldn't agree more	我完全同意	I quite agree / I couldn't agree more ( = I agree completely )
+B1-1137	that's a good point	说得好	Well said!
+B1-1138	what do you think	你怎么看	What do you think..
+B1-1139	do you agree	你同意吗	"Deal?"
+B1-1140	I have a different view	我有不同看法	I think not
+B1-1141	on the contrary	相反	Contrary
+B1-1142	to be honest	说实话	to be honest
+B1-1143	frankly	坦白说	To be honest
+B1-1144	generally speaking	一般来说	generally speaking
+B1-1145	in general	通常	They normally sell their stuff from a piece
+B1-1146	as a matter of fact	事实上	Actually
+B1-1154	I'm convinced	我确信	I'm sure
+B1-1155	no doubt	毫无疑问	out of questions
+B1-1156	small talk	闲聊	Chat
+B1-1161	talk about	谈论	Talk
+B1-1164	change the subject	换话题	Change the subject
+B1-1165	speaking of	说到	Speaking of
+B1-1166	that reminds me	让我想起	Reminds me of
+B1-1167	guess what	你猜怎么着	And guess what?
+B1-1168	did you hear	你听说了吗	Have you heard?
+B1-1169	have you heard	你听说了吗	Have you heard?
+B1-1170	I heard that	我听说	I heard
+B1-1171	what happened	发生了什么	What happened?
+B1-1172	tell me about it	跟我说说	Tell me something.
+B1-1173	how was your weekend	周末过得怎么样	How was your weekend?}
+B1-1174	what have you been up to	最近在忙什么	What have you been up to lately?
+B1-1175	how's everything	一切都好吗	Is everything okay?
+B1-1176	long story short	长话短说	long story short
+B1-1177	to make a long story short	长话短说	long story short
+B1-1180	I mean	我是说	I mean..
+B1-1181	sort of	有点	Smwt
+B1-1182	kind of	有点	Smwt
+B1-1186	outgoing	外向的	Outgoing
+B1-1202	shy	害羞的	Shy
+B1-1203	polite	礼貌的	Polite
+B1-1205	patient	有耐心的	Patient
+B1-1217	have a lot in common	有很多共同点	We have a lot in common
+B1-1218	take after	长得像；效仿	Resemble; imitate
+B1-1219	look up to	尊敬	adored
+B1-1220	look down on	看不起	Look down on
+B1-1246	burnout	职业倦怠	Burnout
+B1-1247	work-life balance	工作与生活平衡	Work-Life Balance
+B1-1262	meet a deadline	赶上截止日期	Meet the deadline
+B1-1263	meet expectations	达到期望	Met expectations
+B1-1264	under pressure	在压力下	Under Pressure
+B1-1265	take on	承担	assume the responsibility
+B1-1266	follow up	跟进	Follow up
+B1-1267	look into	调查	Investigate
+B1-1268	put forward	提出	bring forward1. introduce; propose
+B1-1269	I'd like to discuss	我想讨论	I would like to discuss
+B1-1270	Could you clarify	你能澄清吗	Can you clarify?
+B1-1271	Let me get this straight	让我理清楚	Let me get this straight
+B1-1272	What do you mean by	你是什么意思	What do you mean?
+B1-1273	Can we go over	我们能过一遍吗	Can we go over it?
+B1-1274	Let's move on	我们继续	Let's move on
+B1-1280	app	应用	Applications
+B1-1282	search engine	搜索引擎	Search Engine
+B1-1283	social media	社交媒体	Social Media
+B1-1285	offline	离线	Offline
+B1-1294	cloud	云	Cloud
+B1-1297	server	服务器	Server
+B1-1299	artificial intelligence	人工智能	AI
+B1-1300	machine learning	机器学习	Machine learning
+B1-1306	break down	出故障	Malfunction
+B1-1308	freeze	卡住	stuck up
+B1-1309	log in	登录	Login
+B1-1310	log out	退出	Quit
+B1-1311	click on	点击	Ketuk
+B1-1312	scroll down	向下滚动	Scroll down
+B1-1313	shut down	关机	Shutdown
+B1-1314	sign up	注册	Register
+B1-1315	subscribe to	订阅	SUBSCRIBE
+B1-1316	follow	关注	Follow
+B1-1320	like	点赞	Like
+B1-1323	block	屏蔽	Block
+B1-1331	program	节目	Show "
+B1-1366	fake news	假新闻	FAKE NEWS
+B1-1380	cost of living	生活成本	Living Costs
+B1-1384	interest rate	利率	Interest rate
+B1-1390	forecast	预测	Prediction
+B1-1393	account for	占；解释	Interpret; explain
+B1-1394	add up	加起来	add up1. put together
+B1-1406	global warming	全球变暖	global warming
+B1-1409	carbon footprint	碳足迹	Carbon Footprint
+B1-1429	fossil fuel	化石燃料	Fossil fuel
+B1-1430	natural resource	自然资源	Natural resources
+B1-1431	climate change	气候变化	First, climate change
+B1-1432	carbon neutral	碳中和	Carbon Neutrality
+B1-1433	eco-friendly	环保的	Environmentally friendly
+B1-1434	save energy	节能	Energy Savings
+B1-1435	cut down on	减少	The reduction in the
+B1-1438	secondary school	中学	Secondary
+B1-1441	degree	学位	<g id="Bold">Degree:</g>
+B1-1446	entrance exam	入学考试	entrance examination
+B1-1468	drop out	退学	Drop Out
+B1-1492	overwhelmed	不知所措的	Overwhelmed
+B1-1496	prevent	预防	Prevention
+B1-1506	break up	分手	Breakup
+B1-1507	get back together	复合	composite
+B1-1508	get married	结婚	Marriage
+B1-1512	engagement	订婚	get engaged}
+B1-1515	raise	抚养	parental support
+B1-1517	generation gap	代沟	Generational barrier
+B1-1529	care about	关心	Guan Xin / concerned
+B1-1530	be there for	支持	Support
+B1-1534	settle down	安定下来	Settle down
+B1-1551	effect	效果	Effect
+B1-1552	consequence	后果	Consequences
+B1-1556	perspective	视角	viewpoint
+B1-1563	process	过程	Expected state of trainees
+B1-1564	procedure	程序	Program
+B1-1569	standard	标准	Standardization
+B1-1570	criterion	标准	Standardization
+B1-1574	miss the point	没抓住重点	Missed the point
+B1-1577	under the weather	身体不适	Physical discomfort
+B1-1579	cost an arm and a leg	非常贵	Very expensive
+B1-1580	a blessing in disguise	塞翁失马	the old man lost his mare
+B1-1582	the ball is in your court	轮到你了	It&apos;s your turn
+B1-1583	it's not rocket science	并不难	It's not difficult
+B1-1584	speak of the devil	说曹操曹操到	speak of Cao Cao and Cao Cao arrives
+B1-1585	let the cat out of the bag	泄露秘密	Reveal secrets
+B1-1586	the tip of the iceberg	冰山一角	tip of the iceberg
+B1-1587	in the same boat	处境相同	in the same boat
+B1-1588	on the same page	意见一致	consensus ad idem
+B1-1589	pull someone's leg	开玩笑	Humour
+B1-1590	a piece of cake	小菜一碟	a small appetizer
+B1-1591	hit the sack	去睡觉	Go to sleep
+B1-1592	call it a day	到此为止	so far
+B1-1593	burn the midnight oil	熬夜	Stay up late
+B1-1594	spill the beans	说漏嘴	Slip of the tongue
+B1-1595	get out of hand	失控	Lost Control
+B1-1596	back to square one	回到原点	COMING FULL CIRCLE
+B1-1597	in the long run	从长远看	In the long run
+B1-1598	in the nick of time	及时	timely
+B1-1599	on the spur of the moment	一时冲动	Impulsive
+B1-1600	out of the blue	突然	Sudden
+B1-1601	out of the question	不可能	Impossible
+B1-1602	no pain, no gain	不劳无获	No pain, no gain
+B1-1603	practice makes perfect	熟能生巧	Practice Makes Perfect
+B1-1605	every cloud has a silver lining	黑暗中总有一线光明	There is always a ray of light in the darkness
+B1-1606	don't judge a book by its cover	不要以貌取人	Don"t judge a person by appearances
+B1-1607	two heads are better than one	三个臭皮匠顶个诸葛亮	three ignorant cobblers add up to a genius
+B1-1608	so	那么	then
+B1-1609	now	那么	then
+B1-1610	right	对	Right
+B1-1613	honestly	老实说	honestly speaking
+B1-1617	in fact	事实上	Actually
+B1-1618	to tell you the truth	跟你说实话	To be honest with you,
+B1-1619	if you ask me	要我说	What i wanna say,
+B1-1620	as far as I know	据我所知	as far as I know
+B1-1621	to my knowledge	据我所知	as far as I know
+B1-1622	that said	话虽如此	Having said that
+B1-1623	having said that	话虽如此	Having said that
+B1-1624	even so	即便如此	even so
+B1-1625	nevertheless	然而	and
+B1-1626	nonetheless	然而	and
+B1-1627	despite	尽管	although
+B1-1628	in spite of	尽管	although
+B1-1629	at the same time	同时	that
+B1-1630	moreover	而且	Moreover,
+B1-1631	furthermore	而且	Moreover,
+B1-1633	what's more	更重要的是	The most important
+B1-1634	in other words	换句话说	In other words,
+B1-1635	that is to say	也就是说	is
+B1-1636	for instance	例如	E.g
+B1-1637	to sum up	总之	In all
+B1-1638	in conclusion	总之	In all
+B1-1639	all in all	总的来说	All in all
+B1-1640	put up with	忍受	endure
+B1-1643	get over	克服	overcome
+B1-1646	get into	进入；喜欢上	Get into; like
+B1-1647	get out of	逃避	FLIGHT
+B1-1650	give out	分发	Distribute
+B1-1651	give off	散发	emits
+B1-1653	go over	复习	Review}
+B1-1654	go ahead	继续	CONTINUE
+B1-1655	go without	没有…也行	It's okay without..
+B1-1656	keep up with	跟上	Catch Up
+B1-1657	keep away from	远离	Turn away
+B1-1658	keep off	避开	AVOID
+B1-1659	let down	使失望	Disappoint
+B1-1660	let off	放过	let off
+B1-1661	look out	小心	CAUTION
+B1-1662	look up	查阅；仰望	Consult; look up
+B1-1663	make out	辨认出	Recognize
+B1-1664	make up	编造；化妆	Fabricate; make up
+B1-1665	make up for	弥补	Full Patch
+B1-1666	put up	张贴；住宿	Post; Accommodation
+B1-1667	put down	放下；写下	Put down; write down
+B1-1668	run into	偶遇	Encounter
+B1-1670	set out	出发	Set Off
+B1-1671	show off	炫耀	Show off
+B1-1673	take down	记下	Markdown
+B1-1674	take in	吸收；欺骗	Absorb; deceive
+B1-1675	take over	接管	Connection pipe
+B1-1676	take up	开始从事；占据	Engage in; occupy
+B1-1678	throw up	呕吐	Vomit;
+B1-1680	turn out	结果是	have a result; turn out to be
+B1-1681	turn to	求助于	Seek help from
+B1-1682	work out	解决；锻炼	Resolve; exercise
+B1-1683	wear out	穿破；使疲惫	Wear out; exhaust
+B1-1684	break in	闯入	break into
+B1-1685	break into	闯入	break into
+B1-1686	break out	爆发	Erupt
+B1-1688	call off	取消	CANCEL
+B1-1692	deal with	处理	<g id="Bold">Medical Treatment:</g>
+B1-1693	die out	灭绝	Extinction
+B1-1694	end up	最终成为	Ultimately became
+B1-1695	figure out	弄清楚	Find out
+B1-1696	get rid of	摆脱	Break away
+B1-1697	grow up	长大	Grow down
+B1-1698	hold on to	抓住	Grasp
+B1-1700	put an end to	结束	END
+B1-1702	set an example	树立榜样	ROLE MODELLING:
+B1-1703	take place	发生	HAPPEN
+B1-1704	tell apart	区分	<g id="Bold">Type:</g>
+B1-1706	think of	想到	Think
+B1-1707	turn a blind eye to	视而不见	turns a blind eye to
+B1-1708	watch out for	提防	Be wary of
+B2-1712	relieved	如释重负的	Relieved
+B2-1713	overwhelmed	不知所措的	Overwhelmed
+B2-1727	shocking	令人震惊的	Shocking
+B2-1734	gutted	非常失望的	Very disappointed
+B2-1740	curious	好奇的	Curious
+B2-1746	down to earth	脚踏实地的	Down-to-earth
+B2-1748	outgoing	外向的	Outgoing
+B2-1750	shy	害羞的	Shy
+B2-1751	couldn't care less	完全不在乎	Completely indifferent
+B2-1752	can't be bothered	懒得做	Too lazy to do it
+B2-1753	be up for	愿意做	Willing to do
+B2-1754	be down for	愿意做	Willing to do
+B2-1755	I'm down	我愿意	I Do
+B2-1756	I'm up for it	我愿意	I Do
+B2-1757	I could go for	我想要	I want this
+B2-1758	I'm not keen on	我不太喜欢	I don't really like it
+B2-1759	I'm not too fussed	我不太在意	I don't really care
+B2-1760	It's not my cup of tea	这不是我的菜	This isn't my cup of tea
+B2-1761	That's more my style	那更合我意	That suits me better
+B2-1762	That's right up my alley	正合我意	Music 2 my ears
+B2-1763	It's growing on me	我越来越喜欢了	I like it more and more
+B2-1764	I've gone off it	我不喜欢了	I don't like it anymore
+B2-1765	I'm over it	我不在乎了	I don't care anymore
+B2-1766	It gets on my nerves	它让我烦躁	It makes me irritable
+B2-1767	That's a bit much	有点过分了	That's a bit much
+B2-1768	That's low	太卑鄙了	“Despicable!
+B2-1769	That's not cool	那不够意思	That's not very nice
+B2-1770	That's classy	真有格调	Really stylish
+B2-1771	That's sketchy	有点可疑	A bit suspicious
+B2-1772	That's shady	有点可疑	A bit suspicious
+B2-1773	That's legit	那是真的	And that’s really
+B2-1774	That's a vibe	有氛围	Good atmosphere
+B2-1775	It's a mood	很有感觉	Feels great
+B2-1776	I'm feeling it	我有感觉	I have a feeling
+B2-1777	I'm not feeling it	我没感觉	I don't feel anything
+B2-1778	that's a bit off	有点不对劲	Somenthing wrong!
+B2-1779	sounds like a plan	听起来是个好主意	Sounds like a good idea
+B2-1780	I'm with you	我同意	I Agree
+B2-1781	count me in	算我一个	count me in
+B2-1782	count me out	别算我	Don't count me in
+B2-1783	I'm in	我加入	I'll join
+B2-1784	I'm out	我不干了	I quit
+B2-1790	polite	礼貌的	Polite
+B2-1794	I'm afraid	恐怕	I'm afraid..
+B2-1795	I'm afraid I can't	恐怕不行	It might not be possible..
+B2-1796	I'm not sure if	我不确定是否	I'm not sure if
+B2-1797	I was wondering if	我想知道是否	I wonder if
+B2-1798	Would it be possible	有可能吗	was it possible?
+B2-1799	Would you mind	你介意吗	Do you mind?
+B2-1800	Do you mind if	你介意我…吗	Do you mind if I..
+B2-1801	If it's not too much trouble	如果不麻烦的话	If it's not too much trouble
+B2-1802	No worries	没关系	It's okay
+B2-1803	Not at all	一点也不	not in the least
+B2-1804	Don't mention it	别客气	you are welcome
+B2-1805	It's no big deal	没什么大不了的	it&apos;s not a big deal
+B2-1806	It's fine	没事	It's okay
+B2-1807	It's all good	都很好	It was all good
+B2-1808	I appreciate it	我很感激	I’m GRATEFUL FOR..
+B2-1809	That's very kind of you	你真是太好了	That’s kind.”
+B2-1810	I'd really appreciate it	我将不胜感激	Thank you again,
+B2-1812	Much obliged	非常感谢	Thank you very much
+B2-1813	I owe you one	我欠你一个人情	I owe you a favour
+B2-1814	Let me get this	我来付	I'll pay
+B2-1815	My treat	我请客	As a treat for me
+B2-1816	It's on me	我请客	As a treat for me
+B2-1817	If you don't mind	如果你不介意	If you don't mind
+B2-1818	With all due respect	恕我直言	Lorem ipsum dolor
+B2-1819	No offence	无意冒犯	No offence.’
+B2-1820	Don't take this the wrong way	别误会	Don't get me wrong
+B2-1821	I don't mean to be rude	我不是故意无礼	I didn't mean to be rude
+B2-1822	This might sound odd	这可能听起来奇怪	This may sound strange
+B2-1823	Call me crazy	觉得我疯了也好	It's fine if you think I'm crazy
+B2-1824	I hate to break it to you	我不想告诉你	I don’t want to tell you
+B2-1825	I'm just saying	我只是说说	I'm just saying
+B2-1826	Just a thought	只是一个想法	Just an idea
+B2-1827	For what it's worth	不管怎样	Anyway..
+B2-1828	If I were you	如果我是你	If I were you..
+B2-1829	You might want to	你或许应该	Maybe you should
+B2-1830	You could always	你总是可以	You can always
+B2-1831	Have you considered	你有没有考虑过	Have you ever considered..
+B2-1833	It might be worth	可能值得	It might be worth it
+B2-1834	Maybe we should	也许我们应该	Maybe we should
+B2-1835	Perhaps we could	或许我们可以	Maybe we can
+B2-1836	Let's agree to disagree	我们求同存异吧	Let's seek common ground while reserving our differences
+B2-1837	I see where you're coming from	我理解你的出发点	I understand your point of view
+B2-1838	I hear you	我明白	I know
+B2-1840	That's fair	公平	Fairness
+B2-1841	Each to their own	各有所好	To each their own
+B2-1842	to say the least	至少可以说	To say the least
+B2-1843	needless to say	不用说	needless to say
+B2-1844	suffice it to say	suffice it to say	suffice it to say
+B2-1845	that goes without saying	不言而喻	it goes without saying
+B2-1846	by and large	大体上	Generally
+B2-1847	on the whole	总体上	Overall
+B2-1848	in essence	本质上	essentially
+B2-1849	in effect	实际上	実際に
+B2-1850	in practice	在实践中	In practice:
+B2-1851	in theory	理论上	theoretically
+B2-1852	in principle	原则上	In principle
+B2-1853	in terms of	就…而言	In the case of..
+B2-1855	with respect to	关于	For
+B2-1856	as regards	关于	For
+B2-1859	when it comes to	当涉及到	When it comes to
+B2-1860	speaking of	说到	Speaking of
+B2-1861	that being said	话虽如此	Having said that
+B2-1863	having said that	话虽如此	Having said that
+B2-1864	even though	即使	Even
+B2-1865	even if	即使	Even
+B2-1866	although	虽然	Though
+B2-1868	whereas	然而	and
+B2-1870	despite	尽管	although
+B2-1871	in spite of	尽管	although
+B2-1872	regardless of	不管	Ignore
+B2-1873	irrespective of	不论	Regardless of
+B2-1874	notwithstanding	尽管	although
+B2-1875	consequently	因此	Therefore,
+B2-1877	hence	因此	Therefore,
+B2-1878	therefore	因此	Therefore,
+B2-1880	accordingly	相应地	Accordingly
+B2-1881	as a consequence	因此	Therefore,
+B2-1882	as a result	结果	Results
+B2-1883	for this reason	因此	Therefore,
+B2-1886	thanks to	多亏	Thanks to
+B2-1887	due to	由于	As a result of
+B2-1889	inasmuch as	因为	and one of the reasons that
+B2-1890	provided that	只要	only
+B2-1891	providing that	只要	only
+B2-1892	as long as	只要	only
+B2-1893	so long as	只要	only
+B2-1894	on condition that	条件是	The Conditional Yes
+B2-1895	unless	除非	Who has spoken and it came to pass,
+B2-1897	or else	否则	Otherwise,
+B2-1898	in case	以防	In case
+B2-1899	just in case	以防万一	to guard against the unexpected
+B2-1900	for fear that	唯恐	For fear of
+B2-1901	to the extent that	到…程度	to the extent that..
+B2-1902	to the tune of	达…数额	Amount of..
+B2-1903	in excess of	超过	surpass
+B2-1904	upwards of	超过	surpass
+B2-1905	in the region of	在…左右	Aroundsomething
+B2-1906	in the order of	大约	circa
+B2-1907	roughly	大约	circa
+B2-1908	approximately	大约	circa
+B2-1909	in round numbers	取整	Round
+B2-1910	or so	大约	circa
+B2-1911	and so on	等等	And more
+B2-1912	and so forth	等等	And more
+B2-1913	et cetera	等等	And more
+B2-1914	to name but a few	仅举几例	to name a fewsomething
+B2-1915	among other things	除其他外	Among other things,
+B2-1916	not to mention	更不用说	So, not to mention
+B2-1917	let alone	更不用说	So, not to mention
+B2-1918	far from	远非	far from
+B2-1919	anything but	绝不	absolutely not
+B2-1920	nothing but	只不过	however
+B2-1921	no more than	仅仅	merely
+B2-1922	no less than	不少于	NLT- Not less than
+B2-1923	nowhere near	远不	Far from
+B2-1924	anything like	像…那样	Like..
+B2-1925	sort of	有点	Smwt
+B2-1926	kind of	有点	Smwt
+B2-1927	more or less	差不多	about the same
+B2-1928	up to a point	在某种程度上	and somewhat
+B2-1929	to some extent	在某种程度上	and somewhat
+B2-1930	in a sense	在某种意义上	In a sense
+B2-1931	in a way	在某种程度上	and somewhat
+B2-1932	in one sense	在某种意义上	In a sense
+B2-1933	to all intents and purposes	实际上	実際に
+B2-1934	for all practical purposes	实际上	実際に
+B2-1935	in every sense	在各个方面	In all aspects
+B2-1937	sarcasm	讽刺	Sarcasm
+B2-1939	irony	讽刺	Sarcasm
+B2-1955	disturbing	令人不安的	Disturbing
+B2-1959	troubling	令人困扰的	Disturbing
+B2-1960	speaking of the devil	说曹操曹操到	speak of Cao Cao and Cao Cao arrives
+B2-1961	talk of the devil	说曹操曹操到	speak of Cao Cao and Cao Cao arrives
+B2-1962	it's a small world	世界真小	It's a small world
+B2-1963	small world	世界真小	It's a small world
+B2-1964	fancy meeting you here	真巧在这碰到你	What a coincidence to run into you here
+B2-1965	what are the odds	真巧	coincidence
+B2-1966	no way	不会吧	No way!
+B2-1967	get out of here	不会吧	No way!
+B2-1968	you're kidding	你开玩笑吧	“You’re kidding!
+B2-1969	you're joking	你开玩笑吧	“You’re kidding!
+B2-1970	are you serious	你是认真的吗	are you serious ma
+B2-1971	for real	真的吗	Really
+B2-1975	like I care	我才不在乎	I don't care
+B2-1976	as if I'd care	我才不在乎	I don't care
+B2-1979	you got it	没问题	no problem
+B2-1980	no sweat	没问题	no problem
+B2-1981	piece of cake	小菜一碟	a small appetizer
+B2-1982	no biggie	没什么大不了	it&apos;s not a big deal
+B2-1983	big deal	大事	major event
+B2-1984	who cares	谁在乎	Who cares?
+B2-1985	so what	那又怎样	What does that have to do with you?
+B2-1986	who knows	谁知道	Who knows?
+B2-1987	beats me	我不知道	I have no idea
+B2-1988	you tell me	你告诉我	You tell me
+B2-1989	search me	我不知道	I have no idea
+B2-1990	I'm stumped	我被难住了	I'm stuck
+B2-1991	I'm clueless	我完全不知道	“I haven’t the faintest idea
+B2-1992	I'm lost	我听不懂	I couldn't understand!
+B2-1993	over my head	我听不懂	I couldn't understand!
+B2-1994	goes right over my head	我完全听不懂	I don't understand at all
+B2-1995	on the money	完全正确	Completely True
+B2-1996	spot on	完全正确	Completely True
+B2-1997	dead on	完全正确	Completely True
+B2-1998	bang on	完全正确	Completely True
+B2-1999	you nailed it	你说对了	You're right
+B2-2000	good call	好决定	Good decision
+B2-2001	bad call	糟糕的决定	Bad decision
+B2-2002	nice one	干得好	well done
+B2-2003	well done	做得好	well done
+B2-2004	way to go	干得好	well done
+B2-2005	attaboy	好样的	nice style
+B2-2006	keep it up	继续保持	Keep going!
+B2-2007	you've got this	你能行	You can do it
+B2-2008	go for it	去做吧	Do It!
+B2-2009	give it a shot	试一试	give it a try
+B2-2010	give it a go	试一试	give it a try
+B2-2011	have a crack at	试一试	give it a try
+B2-2012	take a stab at	试着做	Try to do it
+B2-2013	have a bash at	试一试	give it a try
+B2-2014	knock yourself out	尽情去做	Go for it
+B2-2015	suit yourself	随你便	You wish
+B2-2016	be my guest	请便	please do as you wish
+B2-2017	help yourself	请自便	Help yourself
+B2-2018	make yourself at home	别拘束	make yourself at home
+B2-2019	get comfortable	放松点	And relax
+B2-2020	don't be shy	别害羞	Don't be ashamed
+B2-2021	come on in	进来吧	come in
+B2-2022	pull up a chair	坐下	Sit down
+B2-2023	the floor is yours	请讲	Go ahead
+B2-2025	go ahead	说吧	Go ahead
+B2-2026	spit it out	快说	Come on!
+B2-2027	out with it	说出来	Say it
+B2-2028	I'm all ears	我洗耳恭听	I am open
+B2-2029	I'm listening	我在听	I'm here
+B2-2030	tell me more	再多说点	Say a little more
+B2-2031	do tell	快说	Come on!
+B2-2032	no way out	别无选择	have no other choice
+B2-2033	a win-win situation	双赢局面	outdated systems
+B2-2034	a no-win situation	双输局面	Lose-lose situation
+B2-2035	a lose-lose situation	双输局面	Lose-lose situation
+B2-2036	a mixed blessing	喜忧参半	hope mingled with fear
+B2-2037	a necessary evil	必要的恶	The Necessary Evil
+B2-2038	a double-edged sword	双刃剑	Twinblades
+B2-2039	the lesser of two evils	两害相权取其轻	Of two evils, choose the lesser
+B2-2040	a blessing in disguise	塞翁失马	the old man lost his mare
+B2-2041	a mixed bag	好坏参半	Mixed results
+B2-2042	a far cry from	大相径庭	poles apart
+B2-2043	a far cry	相差甚远	Very different
+B2-2044	worlds apart	天差地别	the difference between Heaven and Earth
+B2-2045	night and day	天壤之别	difference of heaven and earth
+B2-2046	like chalk and cheese	截然不同	completely different
+B2-2047	as different as night and day	截然不同	completely different
+B2-2048	cut from the same cloth	一路货色	All the same
+B2-2049	birds of a feather	物以类聚	birds of a feather flock together
+B2-2050	the spitting image of	和…一模一样	Exactly the same as..
+B2-2051	a chip off the old block	虎父无犬子	a tiger father will not beget a dog son
+B2-2052	the apple doesn't fall far from the tree	有其父必有其子	like father, like son
+B2-2053	like father, like son	有其父必有其子	like father, like son
+B2-2054	to look like a million dollars	看起来光彩照人	Looks radiant
+B2-2055	to dress to kill	穿得花枝招展	Dressed up in fancy clothes
+B2-2056	to be all dressed up	盛装打扮	Dress up
+B2-2057	to be dressed to the nines	盛装打扮	Dress up
+B2-2058	to be in one's element	如鱼得水	Heart
+B2-2059	to be out of one's element	格格不入	inharmonious
+B2-2060	to be in one's comfort zone	在舒适区	In the comfort zone
+B2-2061	to step out of one's comfort zone	走出舒适区	Step out of your comfort zone
+B2-2062	to push the envelope	挑战极限	Challenge Extreme
+B2-2063	to raise the bar	提高标准	Raise the bar
+B2-2064	to set the bar	设定标准	Set standards
+B2-2065	to meet the bar	达到标准	come up to the standard
+B2-2066	to fall short	不达标	Skip reaching standard
+B2-2067	to come up short	不达标	Skip reaching standard
+B2-2068	to be second to none	首屈一指	second to none
+B2-2069	to be on a par with	与…不相上下	on a par with..
+B2-2070	to be in a league of one's own	独树一帜	fly one&apos;s own colours
+B2-2071	to be head and shoulders above	远胜于	Far superior to
+B2-2072	to leave someone in the dust	把某人远远甩在后面	Leave someone far behind
+B2-2073	to be left behind	被落下	Left behind
+B2-2074	to keep up with the Joneses	跟邻居攀比	Competing with neighbors
+B2-2075	to keep up appearances	维持体面	Maintain dignity
+B2-2076	to put on a brave face	强装镇定	Pretending to be calm
+B2-2077	to put on a show	装样子	Pretending
+B2-2078	to put on airs	摆架子	put on airs
+B2-2079	to be full of oneself	自以为是	believe oneself infallible
+B2-2080	to get above oneself	狂妄自大	arrogant and conceited
+B2-2081	to have a high opinion of oneself	自视甚高	Having a high opinion of oneself
+B2-2082	to think highly of	高度评价	Highly rated
+B2-2083	to think poorly of	看不起	Look down on
+B2-2084	to hold someone in high regard	非常尊重某人	Have great respect for someone
+B2-2085	to hold someone in low regard	看不起某人	Look down on someone
+B2-2086	to have a soft spot for	对…有好感	Have a good impression of..
+B2-2087	to have a thing about	对…执着	Obsessed with..
+B2-2088	to have a thing for	喜欢	Love
+B2-2089	to have eyes for	只看上	Only interested in
+B2-2090	to fall for	迷上；上当	Fall for; be deceived
+B2-2091	to be smitten with	迷恋	infatuation
+B2-2092	to be infatuated with	迷恋	infatuation
+B2-2093	to be head over heels	神魂颠倒	spirit and soul upside down
+B2-2094	to be lovesick	相思病	lovesickness
+B2-2095	to have a crush on	迷恋	infatuation
+B2-2096	to be taken with	被吸引	Attracted
+B2-2097	to be drawn to	被吸引	Attracted
+B2-2098	to be attracted to	被吸引	Attracted
+B2-2099	to be turned off by	被…倒胃口	Turned off by..
+B2-2100	to put someone off	让某人反感	Offend someone
+B2-2101	to turn someone on	让某人兴奋	To excite someone
+B2-2102	to be turned on by	被…激起兴趣	Be piqued by..
+B2-2103	to hit on someone	搭讪	pickup&#10;
+B2-2104	to chat someone up	搭讪	pickup&#10;
+B2-2105	to come on to someone	勾引某人	Seduce someone
+B2-2106	to make a pass at someone	勾引某人	Seduce someone
+B2-2107	to be seen with	和…交往	Associate with..
+B2-2108	to go out with	和…交往	Associate with..
+B2-2109	to be together	在一起	together
+B2-2110	to be an item	是一对	It's a pair
+B2-2111	to get hitched	结婚	Marriage
+B2-2112	to tie the knot	结婚	Marriage
+B2-2113	to walk down the aisle	步入婚姻殿堂	Entering into marriage
+B2-2114	to be engaged to	与…订婚	Engaged tosomething
+B2-2115	to be married to	与…结婚	Marry..
+B2-2116	to be separated from	与…分居	Separated fromsomething
+B2-2117	to be divorced from	与…离婚	Divorcesomething
+B2-2118	to be single again	恢复单身	Back to being single
+B2-2119	to be on the market	单身待嫁	Single and ready to marry
+B2-2120	to be available	单身	Single person
+B2-2121	to be taken	名花有主	precious flower with an owner
+B2-2122	to be spoken for	名花有主	precious flower with an owner
+B2-2123	to be off the market	已名花有主	Taken
+B2-2124	to get back with	与…复合	Get back together withsomething
+B2-2125	to get back with an ex	与前任复合	Getting back together with an ex
+B2-2126	to be on again, off again	分分合合	On again, off again
+B2-2127	to be on the rocks	关系岌岌可危	The relationship is in jeopardy
+B2-2128	to hit rock bottom	跌到谷底	Hit rock bottom
+B2-2129	to be at rock bottom	处于谷底	At the bottom
+B2-2130	to bottom out	触底	Bottoming out
+B2-2131	to bounce back	反弹	Rebound
+B2-2132	to make a comeback	复出	comeback from retirement
+B2-2133	to stage a comeback	东山再起	staging a comeback
+B2-2134	to rise from the ashes	浴火重生	Rebirth From The Ashes
+B2-2135	to turn over a new leaf	翻开新的一页	Turn over a new leaf
+B2-2136	to start with a clean slate	从头开始	Start from scratch
+B2-2137	to wipe the slate clean	一笔勾销	write off at one stroke
+B2-2138	to turn the corner	好转	Improving
+B2-2139	to be on the mend	好转	Improving
+B2-2140	to be out of the woods	脱离困境	Getting out of a difficult situation
+B2-2141	to be in the clear	清白	innocence
+B2-2142	to be in the pink	身体健康	Good physical health
+B2-2143	to be under the weather	身体不适	Physical discomfort
+B2-2144	to be off color	气色不好	Poor complexion
+B2-2145	to come down with something	生病	Disease
+B2-2146	to be laid up	卧床	Bedridden
+B2-2147	to be back on one's feet	康复	Healing
+B2-2148	to be as right as rain	完全康复	Full recovery
+B2-2149	to be in good shape	身体状况好	Good physical condition
+B2-2150	to be in poor shape	身体状况差	poor physical health
+B2-2151	to be out of shape	身材走样	Deformed body shape
+B2-2152	to get into shape	健身	FITNESS
+B2-2153	to work out	锻炼	Workout
+B2-2154	to bulldoze through	强行通过	Forced passage
+B2-2157	to bulldoze someone	欺压某人	Bully someone
+B2-2158	to trample on	践踏	Trample
+B2-2159	to ride roughshod over	肆意践踏	Wanton trampling
+B2-2160	to walk all over someone	欺负某人	Bully someone
+B2-2161	to push someone around	欺负某人	Bully someone
+B2-2162	to pick on someone	欺负某人	Bully someone
+B2-2163	to pick a fight	挑衅	Provocation
+B2-2164	to start a fight	挑起争端	Provoke a dispute
+B2-2165	to pick a quarrel	挑起争吵	Pick a fight
+B2-2166	to have a bone to pick with	与…有意见	Have an opinion about..
+B2-2167	to have an axe to grind	有私心	Selfish
+B2-2168	to have ulterior motives	别有用心	have ulterior motives
+B2-2169	to have an agenda	有企图	With ulterior motives
+B2-2170	to have a hidden agenda	有不可告人的目的	With ulterior motives
+B2-2171	to be up to something	在搞鬼	Playing tricks
+B2-2172	to be up to no good	没安好心	Having ulterior motives
+B2-2173	to be cooking something up	在密谋	Conspiring
+B2-2174	to be hatching a plan	在策划	In planning
+B2-2175	to be plotting	在密谋	Conspiring
+B2-2176	to be scheming	在谋划	In the planning stage
+B2-2177	to be conniving	在耍阴谋	Conspiring
+B2-2178	to be plotting something	在密谋某事	Conspiring something
+B2-2179	to get wind of	风闻	Rumor
+B2-2180	to catch wind of	听到风声	Hear the wind
+B2-2181	to spill the beans	说漏嘴	Slip of the tongue
+B2-2182	to let the cat out of the bag	泄露秘密	Reveal secrets
+B2-2183	to let slip	说漏嘴	Slip of the tongue
+B2-2184	to blurt out	脱口而出	Blurt out
+B2-2185	to give the game away	露馅	leak
+B2-2186	to give oneself away	露马脚	Reveal one's true colors
+B2-2187	to blow one's cover	暴露身份	Reveal Identity
+B2-2188	to keep something under wraps	保密	Confidential
+B2-2189	to keep something quiet	保密	Confidential
+B2-2190	to keep something to oneself	保守秘密	Secrecy
+B2-2191	to take someone into one's confidence	向某人吐露秘密	Confide a secret to someone
+B2-2192	to be in on the secret	知道内情	In the know
+B2-2193	to be privy to	知情	Informed
+B2-2194	to be in the know	知情	Informed
+B2-2195	to be out of the loop	不知情	Not informed
+B2-2196	to put someone in the picture	让某人了解情况	Bring someone up to speed
+B2-2197	to bring someone up to speed	让某人跟上进度	Bring someone up to speed
+B2-2198	to fill someone in	告诉某人	Tell someone
+B2-2199	to clue someone in	提示某人	Prompt someone
+B2-2200	to give someone the lowdown	告诉某人实情	Tell someone the truth
+B2-2201	to get the lowdown on	了解实情	Understand the facts
+B2-2202	to be in the dark	不知道	Don’t know
+B2-2203	to be kept in the dark	被蒙在鼓里	Kept in the dark
+B2-2204	to be none the wiser	仍然不知道	Still don't know
+B2-2205	to be none the wiser about	仍然不知道	Still don't know
+B2-2206	to put two and two together	推断	(extrapolated)
+B2-2207	to draw a conclusion	得出结论	be brought to the upshot
+B2-2208	to jump to conclusions	草率下结论	jump to the conclusion
+B2-2209	to leap to conclusions	草率下结论	jump to the conclusion
+B2-2210	to make an assumption	做假设	Make assumptions
+B2-2211	to make an educated guess	有根据的猜测	Informed guess
+B2-2212	to take a leap of faith	冒险一试	Take a chance
+B2-2213	to go out on a limb	冒险	Risk Taking
+B2-2214	to stick one's neck out	冒险	Risk Taking
+B2-2215	to put one's foot in it	说错话	Foot in Mouth
+B2-2216	to put one's foot in one's mouth	说错话	Foot in Mouth
+B2-2217	to be put on the spot	被难住	Stuck
+B2-2218	to put someone on the spot	让某人难堪	Embarrass someone
+B2-2219	to be caught off guard	措手不及	caught unprepared
+B2-2220	to be taken aback	大吃一惊	to be startled
+B2-2221	to be blindsided	措手不及	caught unprepared
+B2-2222	to be caught flat-footed	措手不及	caught unprepared
+B2-2223	to be thrown off	被打乱	Disrupted
+B2-2224	to be thrown off guard	失去警惕	Lose vigilance
+B2-2225	to be knocked off balance	失去平衡	Loss of balance
+B2-2226	to be thrown into confusion	陷入混乱	In disarray
+B2-2227	to be at a loss	不知所措	Overwhelmed
+B2-2228	to be at a loss for words	不知说什么好	I don't know what to say
+B2-2229	to be lost for words	不知说什么好	I don't know what to say
+B2-2230	to be speechless	说不出话	Unable to speak
+B2-2231	to be struck dumb	哑口无言	dumbstruck and unable to reply
+B2-2232	to be dumbfounded	目瞪口呆	dumbstruck
+B2-2233	to be flabbergasted	大吃一惊	to be startled
+B2-2234	to be astounded	震惊	Shocked
+B2-2235	to be astonished	惊讶	Surprised
+B2-2236	to be amazed	惊讶	Surprised
+B2-2237	to be taken by surprise	被吓一跳	Startled
+B2-2238	to be in for a surprise	会有惊喜	There will be surprises
+B2-2239	to get the shock of one's life	大吃一惊	to be startled
+B2-2240	to be a shock to the system	令人震惊	That’s shocking!
+B2-2241	to come as a shock	令人震惊	That’s shocking!
+B2-2242	to be a bolt from the blue	晴天霹雳	thunder from a clear sky
+B2-2243	to be a wake-up call	警钟	Alarm bell
+B2-2244	to be a blessing in disguise	塞翁失马	the old man lost his mare
+B2-2245	to be a mixed blessing	喜忧参半	hope mingled with fear
+B2-2246	to be a mixed bag	有好有坏	Some good and some bad
+B2-2247	to be a double-edged sword	双刃剑	Twinblades
+B2-2248	to cut both ways	有利有弊	have both pros and cons
+B2-2249	to have its pros and cons	有利有弊	have both pros and cons
+B2-2250	to have its ups and downs	有起有落	Ups and downs
+B2-2251	to have its fair share of	有相当多的	Quite a lot
+B2-2252	to get more than one bargained for	出乎意料	beyond expectation
+B2-2253	to get what one deserves	得到应有的	Get what you deserve
+B2-2254	to get one's comeuppance	得到报应	Get what you deserve
+B2-2255	to get what's coming to one	得到报应	Get what you deserve
+B2-2256	to get one's just deserts	得到应有的惩罚	Get the punishment you deserve
+B2-2257	to be hoist by one's own petard	搬起石头砸自己的脚	lifting a rock only to smash one&apos;s own foot
+B2-2258	to dig one's own grave	自掘坟墓	Digging one's own grave
+B2-2259	to dig oneself into a hole	陷入困境	fall into difficulty
+B2-2260	to get oneself into a mess	陷入困境	fall into difficulty
+B2-2261	to get into hot water	惹上麻烦	to get into trouble
+B2-2262	to be in hot water	陷入麻烦	In trouble
+B2-2263	to be in deep water	陷入困境	fall into difficulty
+B2-2264	to be out of one's depth	力所不及	beyond the reach of one's capacity
+B2-2265	to be in over one's head	力所不及	beyond the reach of one's capacity
+B2-2266	to bite off more than one can chew	贪多嚼不烂	bite off more than one can chew
+B2-2267	to be out of one's league	能力不足	Insufficient skills / A low level of competence in..
+B2-2268	to be in way over one's head	完全力所不及	Completely beyond my control
+B2-2269	to struggle to keep one's head above water	勉强维持	Barely getting by
+B2-2270	to keep one's head above water	勉强维持	Barely getting by
+B2-2271	to sink or swim	自生自灭	emerges and perishes on his own
+B2-2272	to be left to sink or swim	任其自生自灭	Let it live or die on its own
+B2-2273	to throw someone in at the deep end	让某人直接面对困难	Confront someone with difficulties directly
+B2-2274	to be thrown in at the deep end	被直接推入困境	Being pushed directly into a difficult situation
+B2-2275	to learn the hard way	吃一堑长一智	No pain, no gain
+B2-2276	to learn one's lesson	吸取教训	Learn from experience
+B2-2277	to teach someone a lesson	给某人一个教训	Teach someone a lesson
+B2-2278	to give someone a piece of one's mind	教训某人	Lecture someone
+B2-2279	to read someone the riot act	严厉斥责	Severe reprimand
+B2-2280	to give someone a dressing down	训斥某人	Reprimand someone
+B2-2281	to tell someone off	责备某人	Blame someone
+B2-2282	to tell someone where to get off	让某人安分点	Tell someone to behave
+B2-2283	to put someone in their place	让某人安分	Keep someone in line
+B2-2284	to take someone down a peg	杀杀某人的威风	Take someone down a peg
+B2-2285	to take the wind out of someone's sails	挫某人锐气	Dampen someone's enthusiasm
+B2-2286	to take someone down	使某人失望	Let someone down
+B2-2287	to let someone down	让某人失望	Let someone down
+B2-2288	to let someone go	解雇某人	Dismiss someone
+B2-2289	to let someone have it	斥责某人	call down1. scold; reprimand
+B2-2290	to give someone a hard time	为难某人	To make things difficult for someone
+B2-2291	to give someone a break	放过某人	Let someone off
+B2-2292	to cut someone some slack	放过某人	Let someone off
+B2-2293	to give someone the benefit of the doubt	姑且相信某人	Give someone the benefit of the doubt
+B2-2294	to give someone the cold shoulder	冷落某人	To snub someone
+B2-2295	to give someone the brush-off	敷衍某人	Give someone the brush-off
+B2-2296	to give someone the runaround	搪塞某人	Stall someone
+B2-2297	to lead someone on	误导某人	Mislead someone
+B2-2298	to string someone along	拖延某人	Delay someone
+B2-2299	to play someone false	欺骗某人	Deceive someone
+B2-2300	to play someone for a fool	把某人当傻子	To fool someone
+B2-2301	to make a fool out of someone	愚弄某人	make a fool of sb
+B2-2302	to make a mockery of	嘲笑	ridicule
+B2-2303	to poke fun at	取笑	Making fun of you?
+B2-2304	to make fun of	取笑	Making fun of you?
+B2-2305	to laugh at	嘲笑	ridicule
+B2-2306	to laugh off	一笑置之	dismiss with a laugh
+B2-2307	to laugh in someone's face	当面嘲笑	Laughing in someone's face
+B2-2308	to laugh up one's sleeve	偷偷笑	Sneaky smile
+B2-2309	to crack a joke	讲笑话	to tell a joke
+B2-2310	to crack up	大笑	laughs heartily
+B2-2311	to crack someone up	让某人大笑	Make someone laugh
+B2-2312	to be in stitches	笑得前仰后合	Laughing uncontrollably
+B2-2313	to die laughing	笑死	Hilarious
+B2-2314	to kill oneself laughing	笑死	Hilarious
+B2-2315	to be a laugh a minute	笑料不断	Non-stop laughter
+B2-2316	to be a hoot	非常有趣	Very interesting
+B2-2317	to be a blast	非常有趣	Very interesting
+B2-2318	to be a ball	非常有趣	Very interesting
+B2-2319	to have a blast	玩得很开心	Have fun!
+B2-2320	to have a ball	玩得很开心	Have fun!
+B2-2321	to have the time of one's life	玩得痛快	Have fun
+B2-2322	to have a whale of a time	玩得非常开心	I had a great time
+B2-2323	to paint the town red	狂欢	Rave
+B2-2324	to let one's hair down	放松	Winding down
+B2-2325	to let loose	放松	Winding down
+B2-2327	to wind down	放松	Winding down
+B2-2328	to chill out	放松	Winding down
+B2-2330	to hang loose	放松	Winding down
+B2-2331	to take it easy	放轻松	relax
+B2-2332	to take things easy	放轻松	relax
+B2-2333	to go with the flow	随波逐流	Go with the stream
+B2-2334	to roll with the punches	随机应变	Everything Changes
+B2-2335	to go with the tide	随大流	Go with the flow
+B2-2336	to follow the crowd	随大流	Go with the flow
+B2-2337	to jump on the bandwagon	赶时髦	to follow the dictates of fashion
+B2-2338	to jump on the bandwagon of	加入…潮流	Join the something trend
+B2-2339	to get on the bandwagon	赶时髦	to follow the dictates of fashion
+B2-2340	to be on the bandwagon	跟风	blindly following the crowd
+B2-2341	to be late to the party	反应迟钝	Unresponsive
+B2-2342	to be ahead of the curve	领先一步	Primacy inter pares
+B2-2343	to be ahead of the game	领先	you are in the lead
+B2-2344	to be one step ahead	领先一步	Primacy inter pares
+B2-2345	to stay ahead of	保持领先	Staying Grounded
+B2-2346	to get ahead	取得进步	to make progress
+B2-2347	to get ahead of oneself	操之过急	over-hasty
+B2-2348	to run before one can walk	还没学会走就想跑	Trying to run before you can walk
+B2-2349	to walk before one can run	循序渐进	step-by-step progress
+B2-2350	to crawl before one can walk	循序渐进	step-by-step progress
+B2-2351	to take one step at a time	一步一步来	Take It One Step at a Time
+B2-2352	to take things one step at a time	一步一步来	Take It One Step at a Time
+B2-2353	to get there	达成目标	contacts and suppliers
+B2-2354	to make it	成功	Berhasil
+B2-2355	to make it big	大获成功	Great success
+B2-2356	to make one's mark	留下印记	Leave a mark
+B2-2357	to leave one's mark	留下印记	Leave a mark
+B2-2358	to make a name for oneself	成名	make one’s name
+B2-2359	to carve out a niche	找到定位	Find location
+B2-2360	to find one's niche	找到定位	Find location
+B2-2361	to find one's place	找到位置	Find place
+B2-2362	to find one's calling	找到使命	Find Your Mission
+B2-2363	to find one's vocation	找到天职	Find your calling
+B2-2364	to find one's purpose	找到目标	Object found:
+B2-2365	to find one's direction	找到方向	Find your way
+B2-2366	to find one's way	找到路	Find the way
+B2-2367	to find one's feet	适应	adaptation
+B2-2368	to find one's footing	站稳脚跟	gain a foothold
+B2-2369	to get one's bearings	认清方向	Identify the direction
+B2-2370	to get one's footing	站稳脚跟	gain a foothold
+B2-2371	to gain a foothold	获得立足点	Gain a foothold
+B2-2372	to get a foothold	获得立足点	Gain a foothold
+B2-2373	to establish a foothold	建立立足点	Establish a foothold
+B2-2374	to secure a foothold	确保立足点	Secure a foothold
+B2-2375	to have a foothold in	在…有立足点	Have a foothold insomething
+B2-2376	to gain ground	取得进展	making progress
+B2-2377	to make headway	取得进展	making progress
+B2-2378	to make strides	取得进展	making progress
+B2-2379	to make great strides	取得巨大进展	Make great progress
+B2-2380	to make inroads	取得进展	making progress
+B2-2381	to break new ground	开辟新天地	Opening up new horizons
+B2-2382	to break fresh ground	开辟新天地	Opening up new horizons
+B2-2383	to pave the way	铺平道路	Pave the way
+B2-2384	to pave the way for	为…铺平道路	pave the way forsomething
+B2-2385	to clear the way	扫清障碍	Clear Obstacles
+B2-2386	to clear the path	扫清道路	Clear the path
+B2-2387	to open the door to	为…打开大门	Open the door for..
+B2-2388	to open doors	打开大门	Open the door
+B2-2389	to open up opportunities	创造机会	Creating opportunities
+B2-2390	to create opportunities	创造机会	Creating opportunities
+B2-2391	to seize an opportunity	抓住机会	Take a chance
+B2-2392	to grab an opportunity	抓住机会	Take a chance
+B2-2393	to take an opportunity	抓住机会	Take a chance
+B2-2394	to miss an opportunity	错过机会	Missed opportunity
+B2-2395	to pass up an opportunity	错过机会	Missed opportunity
+B2-2396	to let an opportunity slip	错过机会	Missed opportunity
+B2-2397	to be presented with an opportunity	有机会	Having
+B2-2398	to be given an opportunity	有机会	Having
+B2-2399	to have an opportunity	有机会	Having
+B2-2400	to get an opportunity	有机会	Having
+B2-2401	to have the chance	有机会	Having
+B2-2402	to stand a chance	有机会	Having
+B2-2403	to stand a good chance	很有机会	There's a good chance
+B2-2404	to stand no chance	没有机会	have no opportunity
+B2-2405	to be in with a chance	有机会	Having
+B2-2406	to be in the running	有希望	PROMISING
+B2-2407	to be out of the running	没有希望	No Hope
+B2-2408	to be a contender	是有力竞争者	is a strong contender
+B2-2409	to be a frontrunner	领先者	Leaders
+B2-2410	to be in the lead	领先	you are in the lead
+B2-2411	to take the lead	领先	you are in the lead
+B2-2412	to be in pole position	处于有利位置	In a favorable position
+B2-2413	to get off to a good start	开局良好	Good start
+B2-2414	to get off to a flying start	开局顺利	A good start
+B2-2415	to get off to a bad start	开局不利	It’s not a good start
+B2-2416	to get off on the wrong foot	开局不利	It’s not a good start
+B2-2417	to start off on the right foot	开局顺利	A good start
+B2-2418	to be off to a good start	开局良好	Good start
+B2-2419	to hit the ground running	一上来就顺利	It went smoothly from the start
+B2-2420	to be up and running	运转起来	Get it running
+B2-2421	to get something up and running	让…运转起来	Get something up and running
+B2-2422	to set something up	建立	{0} (Build Up)
+B2-2423	to get something going	让…开始	Letsomethingbegin
+B2-2424	to get the ball rolling	开始行动	Action
+B2-2425	to set the ball rolling	开始行动	Action
+B2-2426	to start the ball rolling	开始行动	Action
+B2-2427	to keep the ball rolling	继续进行	Proceed
+B2-2428	to keep things moving	保持进展	Keep making progress
+B2-2429	to keep things going	保持进展	Keep making progress
+B2-2430	to keep it together	保持镇定	remain calm
+B2-2431	to keep one's cool	保持冷静	Remaining calm
+B2-2432	to keep one's head	保持冷静	Remaining calm
+B2-2433	to keep one's cool under pressure	压力下保持冷静	Keeping calm under pressure
+B2-2434	to stay calm	保持冷静	Remaining calm
+B2-2435	to stay composed	保持镇定	remain calm
+B2-2436	to stay collected	保持镇定	remain calm
+B2-2437	to hold it together	保持镇定	remain calm
+B2-2438	to be unflappable	沉着冷静	Calm and composed
+B2-2439	to be unruffled	镇定自若	Calm demenor
+B2-2440	to be nonplussed	困惑的	confounded
+B2-2441	to be unperturbed	泰然自若	Calm and collected
+B2-2442	to be unfazed	不受影响	Unaffected
+B2-2443	to be undaunted	无畏的	Fearless
+B2-2444	to be undeterred	不气馁的	Undeterred
+B2-2445	to be undiscouraged	不气馁的	Undeterred
+B2-2446	to be unshaken	不动摇的	unwavering
+B2-2447	to be unwavering	坚定不移的	Unwavering
+B2-2448	to be steadfast	坚定不移的	Unwavering
+B2-2449	to be resolute	坚决的	Determined
+B2-2450	to be determined	坚决的	Determined
+B2-2451	to be tenacious	顽强的	Tenacious
+B2-2452	to be persistent	坚持不懈的	Persistent
+B2-2453	to be relentless	不懈的	Relentless
+B2-2454	to be dogged	顽强的	Tenacious
+B2-2455	to be stubborn	固执的	Stubborn
+B2-2456	to be obstinate	固执的	Stubborn
+B2-2457	to be pig-headed	固执的	Stubborn
+B2-2458	to be set in one's ways	固执己见	Keeps thoughts and ideas to self
+B2-2459	to be stuck in one's ways	固守成规	Adherence to established norms
+B2-2460	to be set in stone	一成不变	always the same
+B2-2461	to be carved in stone	一成不变	always the same
+B2-2462	to be written in stone	不可改变	Unchangeable
+B2-2463	to be cast in stone	不可改变	Unchangeable
+B2-2464	to be etched in stone	不可改变	Unchangeable
+B2-2465	to be nailed down	确定下来	Finalize
+B2-2466	to be pinned down	确定下来	Finalize
+B2-2467	to be tied down	被束缚	Restrained
+B2-2468	to be tied up	忙得不可开交	Hands full
+B2-2469	to be tied up with	与…有关	concerned with1. having relation with
+B2-2470	to be tied to	与…绑在一起	Tied tosomething
+B2-2471	to be linked to	与…有关	concerned with1. having relation with
+B2-2472	to be connected to	与…有关	concerned with1. having relation with
+B2-2473	to be related to	与…有关	concerned with1. having relation with
+B2-2474	to be associated with	与…有关	concerned with1. having relation with
+B2-2475	to be linked with	与…有关	concerned with1. having relation with
+B2-2476	to be bound up with	与…密切相关	Closely related tosomething
+B2-2477	to be inextricably linked	密不可分	inseparable
+B2-2478	to be closely related	密切相关	closely related
+B2-2479	to be closely associated	密切相关	closely related
+B2-2480	to be intimately connected	紧密相连	Closely connected
+B2-2481	to be tightly bound	紧密相连	Closely connected
+B2-2482	to be inextricably bound	密不可分	inseparable
+B2-2483	to be intertwined	交织在一起	Intertwined
+B2-2484	to be interwoven	交织在一起	Intertwined
+B2-2485	to be intertwined with	与…交织	Intertwined with..
+B2-2486	to be interwoven with	与…交织	Intertwined with..
+B2-2487	to be entangled with	与…纠缠	Get entangled with..
+B2-2488	to be caught up in	卷入	Entangling
+B2-2489	to be swept up in	卷入	Entangling
+B2-2490	to be caught up in the moment	一时冲动	Impulsive
+B2-2491	to get carried away	忘乎所以	Carefree
+B2-2492	to be carried away	忘乎所以	Carefree
+B2-2493	to be swept away	被冲昏头脑	Dazed
+B2-2494	to be swept off one's feet	倾倒	Toppled over
+B2-2495	to be bowled over	大吃一惊	to be startled
+B2-2496	to be knocked over	被撞倒	Knocked down
+B2-2497	to be blown away	惊叹不已	exclaim in astonishment
+B2-2498	to be knocked out	被淘汰	Eliminated
+B2-2499	to be knocked dead	被迷住	Captivated
+B2-2500	to be knocked sideways	震惊	Shocked
+B2-2501	to be blown off course	偏离方向	Deviation Direction
+B2-2502	to be thrown off course	偏离方向	Deviation Direction
+B2-2503	to be way off beam	完全错误	Completely wrong
+B2-2504	to be way off target	离谱	absurd
+B2-2505	to be way off the mark	离谱	absurd
+B2-2506	to be spot on	完全正确	Completely True
+B2-2507	to be right on the money	完全正确	Completely True
+B2-2508	to be right on target	完全正确	Completely True
+B2-2509	to be right on track	步入正轨	Getting on track
+B2-2510	to be back on track	回到正轨	Back on track
+B2-2511	to get back on track	回到正轨	Back on track
+B2-2512	to put something back on track	使…回到正轨	get something back on track
+B2-2513	to get something back on track	使…回到正轨	get something back on track
+B2-2514	to be on the right track	步入正轨	Getting on track
+B2-2515	to be on the wrong track	走错路	the wrong road
+B2-2516	to be on the right lines	思路正确	The right approach
+B2-2517	to be on the wrong lines	思路错误	Wrong approach
+B2-2518	to be way off	差得远	Not even close
+B2-2519	to be miles off	差得远	Not even close
+B2-2520	to be nowhere near	差得远	Not even close
+B2-2521	to be far from	远非	far from
+B2-2522	to be anything but	绝不	absolutely not
+B2-2523	to be nothing like	完全不像	Not at all like
+B2-2524	to be nothing short of	简直是	It's just..
+B2-2525	to be little short of	简直是	It's just..
+B2-2526	to be no less than	不少于	NLT- Not less than
+B2-2527	to be no more than	不超过	not over
+B2-2528	to be little more than	仅仅是	It's just..
+B2-2529	to be more like	更像是	It's more like..
+B2-2530	to be more of a	更算是	It's more like..
+B2-2531	to be less of a	不太算	Not really
+B2-2532	to be something of a	算是个	It's kind of a..
+B2-2533	to be something like	有点像	It's kind of like..
+B2-2534	to be sort of like	有点像	It's kind of like..
+B2-2535	to be kind of like	有点像	It's kind of like..
+B2-2536	to be along the lines of	类似于	similar to
+B2-2537	to be in the vein of	属于…风格	In the style of..
+B2-2538	to be in the style of	以…风格	In the style of..
+B2-2539	to be in the tradition of	沿袭…传统	Follow the tradition of..
+B2-2540	to be in the mood for	想做	Want to do
+B2-2541	to be in the mood	有心情	In the mood
+B2-2542	to be in no mood	没心情	Not in the mood
+B2-2543	to be not in the mood	没心情	Not in the mood
+B2-2544	to feel like	想做	Want to do
+B2-2545	to feel up to	有心情做	In the mood to do it
+B2-2546	to feel equal to	能胜任	Competent
+B2-2547	to feel capable of	能胜任	Competent
+B2-2548	to feel inclined to	倾向于	tended
+B2-2549	to be inclined to	倾向于	tended
+B2-2550	to be disinclined to	不愿	Reluctant
+B2-2551	to be minded to	倾向于	tended
+B2-2552	to be of the opinion that	认为	thinks
+B2-2553	to be of the view that	认为	thinks
+B2-2554	to be of the belief that	相信	Believe
+B2-2555	to be under the impression that	以为	Thought
+B2-2556	to be under the illusion that	误以为	Mistakenly believe
+B2-2557	to be laboring under the illusion	误以为	Mistakenly believe
+B2-2558	to be deluded into thinking	被误导以为	Misled into believing that
+B2-2559	to be led to believe	被引导相信	Led to believe
+B2-2560	to be given to understand	被告知	are told
+B2-2561	to be given to believe	被使相信	Made to believe
+B2-2562	to be made to believe	被使相信	Made to believe
+B2-2563	to be convinced of	确信	Conviction
+B2-2564	to be convinced that	确信	Conviction
+B2-2565	to be persuaded that	被说服	Persuaded
+B2-2566	to be satisfied that	确信	Conviction
+B2-2567	to be assured that	确信	Conviction
+B2-2568	to be certain of	确定	Confirm
+B2-2569	to be sure of	确定	Confirm
+B2-2570	to be confident of	有信心	Confident
+B2-2571	to be confident about	有信心	Confident
+B2-2572	to be confident in	信任	TRUST
+B2-2573	to be optimistic about	对…乐观	Optimistic about..
+B2-2574	to be pessimistic about	对…悲观	Pessimistic about..
+B2-2575	to be hopeful about	对…抱希望	Have hope for..
+B2-2576	to be hopeful of	希望	Hopes
+B2-2577	to be fearful of	害怕	scary
+B2-2578	to be fearful for	为…担心	Worry about..
+B2-2579	to be apprehensive about	担忧	Worry
+B2-2580	to be anxious about	焦虑	Anxious
+B2-2581	to be anxious for	渴望	thirst for
+B2-2582	to be anxious to	急于	Eager
+B2-2583	to be eager to	渴望	thirst for
+B2-2584	to be keen to	渴望	thirst for
+B2-2585	to be keen on	喜欢	Love
+B2-2586	to be avid for	渴望	thirst for
+B2-2587	to be avid about	热衷	Keen
+B2-2588	to be enthusiastic about	热衷	Keen
+B2-2589	to be passionate about	热爱	Passion
+B2-2590	to be fanatical about	狂热	Zealous
+B2-2591	to be obsessed with	痴迷	Obsessed
+B2-2592	to be preoccupied with	全神贯注于	Focus on
+B2-2593	to be consumed with	被…吞噬	Engulfed by..
+B2-2594	to be consumed by	被…吞噬	Engulfed by..
+B2-2595	to be driven by	被…驱动	Driven by..
+B2-2596	to be motivated by	被…激励	Inspired bysomething
+B2-2597	to be inspired by	受…启发	Inspired by..
+B2-2598	to be influenced by	受…影响	Affected by..
+B2-2599	to be shaped by	被…塑造	Shaped by..
+B2-2600	to be formed by	被…形成	Formed bysomething
+B2-2601	to be molded by	被…塑造	Shaped by..
+B2-2602	to be conditioned by	受…制约	subject to ..
+B2-2603	to be determined by	由…决定	Determined bysomething
+B2-2604	to be dictated by	由…决定	Determined bysomething
+B2-2605	to be governed by	受…支配	governed bysomething
+B2-2606	to be regulated by	受…管制	Subject tosomething
+B2-2607	to be controlled by	受…控制	Under the control of..
+B2-2608	to be dominated by	被…支配	Dominated by..
+B2-2609	to be overshadowed by	被…掩盖	Covered by..
+B2-2610	to be eclipsed by	被…遮盖	Covered by..
+B2-2611	to be dwarfed by	相形见绌	Pale in comparison
+B2-2612	to be outshone by	被…比下去	Overshadowed by..
+B2-2613	to be surpassed by	被…超越	Overtaken by..
+B2-2614	to be exceeded by	被…超过	Overtaken by..
+B2-2615	to be outweighed by	被…超过	Overtaken by..
+B2-2616	to be offset by	被…抵消	Offset bysomething
+B2-2617	to be countered by	被…抵消	Offset bysomething
+B2-2618	to be balanced by	被…平衡	Balanced by..
+B2-2619	to be compensated by	被…补偿	Compensated bysomething
+B2-2620	to be made up for by	被…弥补	Compensated for by..
+B2-2621	to be redeemed by	被…补救	Remediated bysomething
+B2-2622	to be salvaged by	被…挽救	Saved by..
+B2-2623	to be rescued by	被…拯救	Saved by..
+B2-2624	to be saved by	被…拯救	Saved by..
+B2-2625	to be delivered from	被解救	Rescued
+B2-2626	to be freed from	被解放	Liberated
+B2-2627	to be liberated from	被解放	Liberated
+B2-2628	to be released from	被释放	is discharged
+B2-2629	to be exempt from	免除	Exempt
+B2-2630	to be immune to	免疫	Resist
+B2-2631	to be immune from	免除	Exempt
+B2-2632	to be resistant to	抵抗	resistance
+B2-2633	to be resistant against	抵抗	resistance
+B2-2634	to be proof against	能抵御	Resistant to
+B2-2635	to be impervious to	不受影响	Unaffected
+B2-2636	to be impermeable to	不透	Opaque
+B2-2637	to be impenetrable to	穿透不过	Unable to penetrate
+B2-2638	to be inaccessible to	无法接近	Inaccessible
+B2-2639	to be inaccessible by	无法到达	Not Reachable
+B2-2640	to be unavailable to	不可用	Terminal Not Available
+B2-2641	to be unavailable for	不能	She could not be sure
+B2-2642	to be unobtainable	无法获得	Unable to obtain
+B2-2643	to be unattainable	无法达到	Cannot be achieved
+B2-2644	to be unachievable	无法实现	Not implemented
+B2-2645	to be unrealizable	无法实现	Not implemented
+B2-2646	to be impracticable	不切实际	unrealistic
+B2-2647	to be impractical	不切实际	unrealistic
+B2-2648	to be unfeasible	不可行	Don't
+B2-2649	to be infeasible	不可行	Don't
+B2-2650	to be viable	可行的	Feasible
+B2-2651	to be feasible	可行的	Feasible
+B2-2652	to be practicable	可行的	Feasible
+B2-2653	to be practical	实际的	Is Practical
+B2-2654	to be realistic	现实的	Realistic
+B2-2655	to be down-to-earth	脚踏实地的	Down-to-earth
+B2-2656	to be grounded	脚踏实地的	Down-to-earth
+B2-2657	to be level-headed	头脑清醒的	Clear-headed
+B2-2658	to be clear-headed	头脑清醒的	Clear-headed
+B2-2659	to be cool-headed	头脑冷静的	Level-headed
+B2-2660	to be level-headed about	冷静看待	Take a calm view
+B2-2661	to be rational	理性的	Rational
+B2-2662	to be reasonable	合理的	Reasonable
+B2-2663	to be sensible	明智的	Wise
+B2-2664	to be logical	合逻辑的	Logical
+B2-2665	to be coherent	连贯的	Coherent
+B2-2666	to be consistent	一致的	Consistent
+B2-2667	to be inconsistent	不一致的	Inconsistent
+B2-2668	to be contradictory	矛盾的	Contradictory
+B2-2669	to be paradoxical	矛盾的	Contradictory
+B2-2670	to be absurd	荒谬的	Absurd
+B2-2671	to be ridiculous	荒谬的	Absurd
+B2-2672	to be ludicrous	荒谬的	Absurd
+B2-2673	to be preposterous	荒谬的	Absurd
+B2-2674	to be nonsensical	荒谬的	Absurd
+B2-2675	to be illogical	不合逻辑的	illogical
+B2-2676	to be irrational	不理性的	Irrational
+B2-2677	to be unreasonable	不合理的	Unreasonable
+B2-2678	to be senseless	无意义的	meaningless
+B2-2679	to be pointless	无意义的	meaningless
+B2-2680	to be futile	徒劳的	Futile
+B2-2681	to be vain	徒劳的	Futile
+B2-2682	to be fruitless	徒劳的	Futile
+B2-2683	to be unsuccessful	不成功的	Unsuccessful
+B2-2684	to be ineffective	无效的	Invalid
+B2-2685	to be inefficient	效率低的	Inefficient
+B2-2686	to be effectual	有效的	Activities
+B2-2687	to be efficacious	有效的	Activities
+B2-2688	to be potent	有效的	Activities
+B2-2689	to be powerful	强大的	Powerful
+B2-2690	to be forceful	有力的	Powerful
+B2-2691	to be persuasive	有说服力的	Persuasive
+B2-2692	to be convincing	令人信服的	Convincing
+B2-2693	to be compelling	引人信服的	Convincing
+B2-2694	to be cogent	有说服力的	Persuasive
+B2-2695	to be plausible	看似合理的	Seemingly reasonable
+B2-2696	to be credible	可信的	Credible
+B2-2697	to be believable	可信的	Credible
+B2-2698	to be trustworthy	值得信任的	trustworthy
+B2-2699	to be reliable	可靠的	reliable
+B2-2700	to be dependable	可靠的	reliable
+B2-2701	to be honest	诚实的	Honest
+B2-2702	to be truthful	诚实的	Honest
+B2-2703	to be candid	坦率的	Candid
+B2-2704	to be frank	坦率的	Candid
+B2-2705	to be forthright	直率的	Straightforward
+B2-2706	to be outspoken	直言不讳的	Blunt
+B2-2707	to be blunt	直率的	Straightforward
+B2-2708	to be direct	直接的	Direct
+B2-2709	to be straightforward	直截了当的	Straightforward
+B2-2710	to be to the point	切中要害	Right on the money
+B2-2711	to be blunt about	直率地说	To put it bluntly
+B2-2712	to put it bluntly	直说吧	Just say it
+B2-2713	to put it frankly	坦率地说	Let's be franksomething
+B2-2714	to put it plainly	直白地说	To put it bluntly
+B2-2715	to put it simply	简单地说	To put it short and simple:
+B2-2716	to put it another way	换句话说	In other words,
+B2-2717	to put it differently	换句话说	In other words,
+B2-2718	to make a long story short	长话短说	long story short
+B2-2719	to cut a long story short	长话短说	long story short
+B2-2720	to cut to the chase	直奔主题	Get straight to the point
+B2-2721	to get to the point	切入正题	Get to the point
+B2-2722	to get down to business	开始正事	Let's get down to business
+B2-2723	to get down to brass tacks	言归正传	return to the topic
+B2-2724	to skip to the chase	直奔主题	Get straight to the point
+B2-2725	to beat around the bush	拐弯抹角	beat around the bush
+B2-2726	to beat about the bush	拐弯抹角	beat around the bush
+B2-2727	to skirt around the issue	回避问题	AVOIDING PROBLEMS
+B2-2728	to skirt the issue	回避问题	AVOIDING PROBLEMS
+B2-2729	to sidestep the issue	回避问题	AVOIDING PROBLEMS
+B2-2730	to dodge the question	回避问题	AVOIDING PROBLEMS
+B2-2731	to evade the question	回避问题	AVOIDING PROBLEMS
+B2-2732	to avoid the question	回避问题	AVOIDING PROBLEMS
+B2-2733	to parry the question	回避问题	AVOIDING PROBLEMS
+B2-2734	to fend off the question	回避问题	AVOIDING PROBLEMS
+B2-2735	to hedge one's bets	两面下注	Betting on both sides
+B2-2736	to sit on the fence	骑墙	Sitting on the fence
+B2-2737	to be on the fence	犹豫不决	hesitation and indecision
+B2-2738	to be undecided	犹豫不决	hesitation and indecision
+B2-2739	to be torn between	左右为难	Dilemma
+B2-2740	to be in two minds	犹豫不决	hesitation and indecision
+B2-2741	to be of two minds	犹豫不决	hesitation and indecision
+B2-2742	to have mixed feelings	心情复杂	Mixed feelings
+B2-2743	to have second thoughts	重新考虑	reconsider
+B2-2744	to think twice	三思	think three times
+B2-2745	to think again	重新考虑	reconsider
+B2-2746	to have a change of heart	改变主意	Ah change your mind
+B2-2747	to change one's mind	改变主意	Ah change your mind
+B2-2748	to change one's tune	改变口气	Change tone
+B2-2749	to sing a different tune	改变说法	Change the wording
+B2-2750	to eat one's words	收回前言	eat one's words
+B2-2751	to eat humble pie	低声下气道歉	Humbly apologize
+B2-2752	to swallow one's pride	放下自尊	Let go of your ego
+B2-2753	to swallow one's words	收回前言	eat one's words
+B2-2754	to take back one's words	收回前言	eat one's words
+B2-2755	to take it back	收回前言	eat one's words
+B2-2756	to stand by one's words	信守诺言	Keep your promises
+B2-2757	to stand by one's decision	坚持决定	Stick to your decision
+B2-2758	to stick to one's guns	坚持立场	Stand your ground
+B2-2759	to hold one's ground	坚持立场	Stand your ground
+B2-2760	to stand one's ground	坚持立场	Stand your ground
+B2-2761	to dig one's heels in	固执己见	Keeps thoughts and ideas to self
+B2-2762	to dig in	固执己见	Keeps thoughts and ideas to self
+B2-2763	to be adamant	坚决的	Determined
+B2-2764	to be insistent	坚持的	Persistent
+B2-2765	to be unyielding	不屈的	Unyielding
+B2-2766	to be uncompromising	不妥协的	Uncompromising
+B2-2767	to be inflexible	不灵活的	Inflexible
+B2-2768	to be rigid	死板的	Rigid
+B2-2769	to be obstreperous	倔强的	Stubborn
+B2-2770	to be recalcitrant	倔强的	Stubborn
+B2-2771	to be intractable	难处理的	Difficult to handle
+B2-2772	to be unmanageable	难管理的	Difficult to manage
+B2-2773	to be uncontrollable	无法控制的	Uncontrollable
+B2-2774	to be ungovernable	无法控制的	Uncontrollable
+B2-2775	to be unruly	不守规矩的	Disruptive
+B2-2776	to be rowdy	吵闹的	Cacophonous
+B2-2777	to be boisterous	喧闹的	Noisy
+B2-2778	to be raucous	喧闹的	Noisy
+B2-2779	to be clamorous	吵闹的	Cacophonous
+B2-2780	to be noisy	吵闹的	Cacophonous
+B2-2781	to be deafening	震耳欲聋的	ear-splitting&apos;s
+B2-2782	to be silent	沉默的	Silent
+B2-2784	to be hushed	安静的	Quiet
+B2-2785	to be still	静止的	Static
+B2-2786	to be motionless	一动不动的	Motionless
+B2-2787	to be immobile	不动的	Sticky
+B2-2788	to be stationary	静止的	Static
+B2-2789	to be static	静态的	Static
+B2-2790	to be dynamic	动态的	Dynamic
+B2-2792	to be energetic	精力充沛的	energetic
+B2-2793	to be vigorous	精力充沛的	energetic
+B2-2794	to be lively	活泼的	Lively
+B2-2795	to be animated	活跃的	Active
+B2-2796	to be spirited	精神饱满的	Energetic
+B2-2797	to be vivacious	活泼的	Lively
+B2-2798	to be bubbly	活泼的	Lively
+B2-2799	to be effervescent	活泼的	Lively
+B2-2800	to be extroverted	外向的	Outgoing
+B2-2801	to be introverted	内向的	something reserved
+B2-2802	to be reserved	含蓄的	Subtle
+B2-2803	to be reticent	沉默寡言的	Reserved
+B2-2804	to be taciturn	沉默寡言的	Reserved
+B2-2805	to be tight-lipped	守口如瓶的	Tight-lipped
+B2-2806	to be close-lipped	守口如瓶的	Tight-lipped
+B2-2807	to be secretive	秘密的	confidential
+B2-2808	to be cagey	谨慎的	Cautious
+B2-2809	to be evasive	回避的	Evasive
+B2-2810	to be equivocal	模棱两可的	Ambiguous
+B2-2811	to be ambiguous	模棱两可的	Ambiguous
+B2-2812	to be vague	含糊的	Vague
+B2-2813	to be unclear	不清楚的	unclear
+B2-2814	to be obscure	晦涩的	Obscure
+B2-2815	to be cryptic	神秘的	Mysterious
+B2-2816	to be enigmatic	神秘的	Mysterious
+B2-2817	to be puzzling	令人困惑的	Confusing
+B2-2818	to be baffling	令人困惑的	Confusing
+B2-2819	to be perplexing	令人困惑的	Confusing
+B2-2820	to be confounding	令人困惑的	Confusing
+B2-2821	to be mystifying	令人困惑的	Confusing
+B2-2822	to be bewildering	令人困惑的	Confusing
+B2-2823	to be disorienting	令人迷惑的	Puzzling
+B2-2824	to be confusing	令人困惑的	Confusing
+B2-2825	to be mixed up	搞混了	I got confused
+B2-2826	to be muddled	混乱的	Chaos&apos;
+B2-2827	to be muddled up	搞混了	I got confused
+B2-2828	to be jumbled	混乱的	Chaos&apos;
+B2-2829	to be jumbled up	搞混了	I got confused
+B2-2830	to be scrambled	混乱的	Chaos&apos;
+B2-2831	to be disorganized	无组织的	/ Unorganized
+B2-2832	to be chaotic	混乱的	Chaos&apos;
+B2-2833	to be in chaos	一片混乱	lot of chaos and mayhem with them all
+B2-2834	to be in disarray	一片混乱	lot of chaos and mayhem with them all
+B2-2835	to be at sixes and sevens	乱七八糟	everything in disorder
+B2-2836	to be in a mess	一团糟	complete mess
+B2-2837	to be in a muddle	一团糟	complete mess
+B2-2838	to be in a jumble	一团糟	complete mess
+B2-2839	to be in a tangle	一团糟	complete mess
+B2-2840	to be all over the place	乱七八糟	everything in disorder
+B2-2841	to be all over the shop	乱七八糟	everything in disorder
+B2-2842	to be higgledy-piggledy	乱七八糟	everything in disorder
+B2-2843	to be topsy-turvy	颠倒的	Inverted
+B2-2844	to be upside down	倒置的	Inverted
+B2-2845	to be inside out	里外翻的	Inside-out
+B2-2846	to be back to front	前后颠倒的	Back to front
+B2-2847	to be ass backwards	完全颠倒	Completely reversed
+B2-2848	to be the wrong way round	弄反了	It's the wrong way around
+B2-2849	to get something the wrong way round	弄反了	It's the wrong way around
+B2-2850	to get one's wires crossed	误会	Misunderstanding
+B2-2851	to get one's lines crossed	误会	Misunderstanding
+B2-2852	to get one's signals crossed	误会	Misunderstanding
+B2-2853	to have crossed wires	误会	Misunderstanding
+B2-2854	to be at cross purposes	各说各话	Each to his own
+B2-2855	to be talking at cross purposes	各说各话	Each to his own
+B2-2856	to be on the same wavelength	心有灵犀	heart consonance
+B2-2857	to be on the same page	意见一致	consensus ad idem
+B2-2858	to be on the same track	同一思路	The same line of thinking
+B2-2859	to be in sync	同步	Sinc
+B2-2860	to be in sync with	与…同步	Sync with <ph x="1"/>]]
+B2-2861	to be out of sync	不同步	Do Not Sync
+B2-2862	to be out of sync with	与…不同步	Not in sync with..
+B2-2863	to be in tune with	与…合拍	In sync with..
+B2-2864	to be out of tune with	与…不合拍	Out of sync withsomething
+B2-2865	to be in harmony with	与…和谐	In harmony withsomething
+B2-2866	to be out of harmony with	与…不和谐	Incompatible withsomething
+B2-2867	to be at odds with	与…不一致	Inconsistent withsomething
+B2-2868	to be at loggerheads with	与…争执	Quarrel withsomething
+B2-2869	to be at war with	与…交战	At war withsomething
+B2-2870	to be at peace with	与…和睦	Be at peace withsomething
+B2-2871	to be in conflict with	与…冲突	Bertabrakan dengan {0}
+B2-2872	to be in conflict	有冲突	Conflict exists
+B2-2873	to come into conflict with	与…发生冲突	Conflict withsomething
+B2-2874	to come into contact with	接触	Access to
+B2-2875	to come into possession of	拥有	owns
+B2-2876	to come into being	形成	Form
+B2-2877	to come into existence	存在	Existence
+B2-2878	to come into effect	生效	ENTRY INTO FORCE
+B2-2879	to come into force	生效	ENTRY INTO FORCE
+B2-2880	to come into play	发挥作用	Make it count
+B2-2881	to come into focus	清晰起来	Become clear
+B2-2882	to come into view	出现在眼前	Appearing before one's eyes
+B2-2883	to come into line with	与…一致	Consistent withsomething
+B2-2884	to fall into line with	与…一致	Consistent withsomething
+B2-2885	to fall into place	各就各位	Steady
+B2-2886	to fall into step	跟上步伐	Keep up the pace
+B2-2887	to fall into step with	与…步调一致	In step withsomething
+B2-2888	to fall into the background	退居幕后	Step back into the shadows
+B2-2889	to fade into the background	退居幕后	Step back into the shadows
+B2-2890	to be pushed into the background	被忽视	Neglected
+B2-2891	to be relegated to the background	被边缘化	Marginalized
+B2-2892	to be sidetracked	被转移注意力	Distracted
+B2-2893	to be distracted	分心	Distracting
+B2-2894	to be diverted	分心	Distracting
+B2-2895	to be thrown off track	偏离正轨	Thrown off track?
+B2-2896	to be knocked off course	偏离方向	Deviation Direction
+B2-2897	to be pushed off course	偏离方向	Deviation Direction
+B2-2898	to get sidetracked	跑题	Off-topic
+B2-2899	to go off on a tangent	跑题	Off-topic
+B2-2900	to go off at a tangent	跑题	Off-topic
+B2-2901	to go off topic	跑题	Off-topic
+B2-2902	to go off the point	跑题	Off-topic
+B2-2903	to go off the rails	出轨	Cheating
+B2-2904	to go off the deep end	发疯	Going Ape?
+B2-2905	to go off the handle	发火	Angry
+B2-2906	to fly off the handle	发火	Angry
+B2-2907	to blow off steam	发泄	Catharsis
+B2-2908	to let off steam	发泄	Catharsis
+B2-2909	to vent one's spleen	发泄	Catharsis
+B2-2910	to vent one's anger	发泄愤怒	Vent anger
+B2-2911	to work off one's anger	消气	Deflate
+B2-2912	to take it out on	拿…出气	Take it out on..
+B2-2913	to take one's frustration out on	拿…撒气	Take it out on..
+B2-2914	to take one's anger out on	拿…发火	Take it out on..
+B2-2915	to lash out at	抨击	Criticize
+B2-2916	to lash out	猛烈抨击	Harsh criticism
+B2-2917	to hit out at	抨击	Criticize
+B2-2918	to hit back at	回击	Counterattack
+B2-2919	to strike back at	反击	Fight back
+B2-2920	to fight back	反击	Fight back
+B2-2921	to fight off	击退	Knockback
+B2-2922	to fend off	击退	Knockback
+B2-2923	to ward off	避开	AVOID
+B2-2924	to keep at bay	使无法靠近	Make it inaccessible
+B2-2925	to hold at bay	使无法靠近	Make it inaccessible
+B2-2926	to keep something at bay	防止…逼近	Preventsomething from approaching
+B2-2927	to hold something at bay	防止…逼近	Preventsomething from approaching
+B2-2928	to stave off	挡开	Push aside
+B2-2929	to stave off bankruptcy	避免破产	Avoid bankruptcy
+B2-2931	to prevent	预防	Prevention
+B2-2932	to preclude	排除	Exclude
+B2-2933	to forestall	预先阻止	Pre-block
+B2-2934	to forestall disaster	防患于未然	prevent troubles before the event
+B2-2935	to nip something in the bud	防患于未然	prevent troubles before the event
+B2-2936	to head something off	阻止	Block
+B2-2937	to head off	阻止	Block
+B2-2938	to head off a crisis	防止危机	Preventing crises
+B2-2939	to head off a problem	防止问题	Prevent issues
+B2-2940	to cut off	切断	cut off
+B2-2941	to cut off the supply	切断供应	Cut off supply
+B2-2942	to cut off all contact	断绝联系	Disconnecting ..
+B2-2943	to cut off relations	断绝关系	break off with
+B2-2944	to break off	中断	Interrupt
+B2-2945	to break off relations	断绝关系	break off with
+B2-2946	to break off negotiations	中断谈判	Suspend negotiations
+B2-2947	to break off contact	断绝联系	Disconnecting ..
+B2-2948	to break off an engagement	解除婚约	renounce an engagement
+B2-2949	to break off a conversation	中断谈话	Interrupt conversation
+B2-2950	to break off mid-sentence	说到一半停住	Stop mid-sentence
+B2-2951	to break off in mid-sentence	说到一半停住	Stop mid-sentence
+B2-2952	to leave off	停止	Stop\tF6
+B2-2953	to leave off doing	停止做	Stop doing
+B2-2954	to leave off where	从…停下处继续	Resume from..
+B2-2955	to pick up where one left off	从停下处继续	Resume from where you left off
+B2-2956	to resume	恢复	Recover
+B2-2957	to resume negotiations	恢复谈判	renewal of negotiation
+B2-2958	to resume normal service	恢复正常服务	Restore normal service
+B2-2959	to resume normal operations	恢复正常运行	Resume normal operation
+B2-2960	to resume one's duties	恢复职责	Resume Responsibilities
+B2-2961	to resume one's seat	复职	Reinstatement
+B2-2962	to resume one's position	复职	Reinstatement
+B2-2963	to resume one's career	恢复职业生涯	Resume your career
+B2-2964	to resume hostilities	恢复敌对	Resumption of hostilities
+B2-2965	to resume fighting	恢复战斗	Resume Battle
+B2-2966	to resume talking	继续交谈	Continue the conversation
+B2-2967	to resume work	恢复工作	Return to Work
+B2-2968	to resume business	恢复营业	Restart of business

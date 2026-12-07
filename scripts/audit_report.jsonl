@@ -1,0 +1,13 @@
+{"id": "A1-0352", "ok": false, "issue": "GRAMMAR", "fix": "My brother is in Grade Five."}
+{"id": "A1-0419", "ok": false, "issue": "TRANSLATION", "fix": "It is late, so I will take a taxi."}
+{"id": "A1-0482", "ok": false, "issue": "TRANSLATION", "fix": "I can hear the dog barking. (or change cn to 我能听见狗。)"}
+{"id": "A2-0591", "ok": false, "issue": "NO_TARGET", "fix": "Good news — the shoes are no longer out of stock; they have your size."}
+{"id": "A2-0693", "ok": false, "issue": "GRAMMAR: 'The cut got an infection' is unnatural; native speakers say 'got infected'.", "fix": "The cut on his arm got infected."}
+{"id": "A2-0843", "ok": false, "issue": "TRANSLATION: Chinese uses past/completed tense 很快就来了 while English is future 'will come soon'", "fix": "Don't worry. The bus will come soon. (别担心。公交车很快就来。)"}
+{"id": "A2-0898", "ok": false, "issue": "GRAMMAR: 'the direction to the bank' is unnatural; natives say 'directions to the bank'", "fix": "Can you give me directions to the bank?"}
+{"id": "B1-1422", "ok": false, "issue": "GRAMMAR", "fix": "Pollution from the factory damaged the river badly."}
+{"id": "B1-1693", "ok": false, "issue": "TRANSLATION", "fix": "Many old animal species have died out over time."}
+{"id": "B2-1759", "ok": false, "issue": "TRANSLATION", "fix": ""}
+{"id": "B2-1875", "ok": false, "issue": "GRAMMAR: 'so consequently' is redundant; a native speaker would use only one connector", "fix": "The road was blocked, so we arrived late."}
+{"id": "B2-1901", "ok": false, "issue": "GRAMMAR", "fix": "He was so tired that he fell asleep at dinner, to the extent that he could barely speak."}
+{"id": "B2-1961", "ok": false, "issue": "GRAMMAR", "fix": "Speak of the devil — we were just talking about you!"}

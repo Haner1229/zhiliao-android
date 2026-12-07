@@ -1,0 +1,17 @@
+node_modules/
+dist/
+src-tauri/target/
+# 音频由 CI 用 scripts/gen_audio.py 复现生成，不入库（40MB）
+src-tauri/resources/audio/
+# 语音助手由 CI/本地用 swiftc 从 src-tauri/asr/ 源码编译，不入库
+src-tauri/binaries/*
+*.db
+*.db-wal
+*.db-shm
+# 音频（40MB）和内容包（40MB）由 CI/本地脚本复现生成，不入库
+.env
+*.key
+.DS_Store
+# 安装包走 GitHub Releases，不入库（历史版本约 1GB）
+*.dmg
+*.bundle

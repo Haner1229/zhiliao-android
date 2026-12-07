@@ -1,0 +1,79 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      - name: Install dependencies
+        run: npm install
+
+      # 语音输入助手：编译两个架构并合并为 universal，供 universal app 调用
+      - name: Build ASR helper (universal)
+        run: |
+          swiftc -O src-tauri/asr/zhiliao_asr.swift -o /tmp/zhiliao_asr_aarch64 -target arm64-apple-macos11
+          swiftc -O src-tauri/asr/zhiliao_asr.swift -o /tmp/zhiliao_asr_x86_64 -target x86_64-apple-macos11
+          mkdir -p src-tauri/binaries
+          lipo -create /tmp/zhiliao_asr_aarch64 /tmp/zhiliao_asr_x86_64 -o src-tauri/binaries/zhiliao_asr-universal-apple-darwin
+          chmod +x src-tauri/binaries/zhiliao_asr-universal-apple-darwin
+          ls -lh src-tauri/binaries/
+
+      # 音频不入库（40MB），在 CI 用同一脚本从种子 TSV 复现生成
+      - name: Setup Python and generate offline assets
+        run: |
+          python3 scripts/gen_content_pack.py
+          python3 -m venv /tmp/zhiliao-venv
+          /tmp/zhiliao-venv/bin/pip install --quiet edge-tts
+          /tmp/zhiliao-venv/bin/python scripts/gen_audio.py
+
+      # Tauri 自带 bundle_dmg.sh 在新 macOS 上偶发失败；下一步会校验 .app 是否存在并兜底打包
+      - name: Build Tauri app (universal)
+        run: |
+          npm run tauri build -- --target universal-apple-darwin || echo "::warning::Tauri bundle step failed; verifying .app in next step"
+
+      - name: Package dmg
+        run: |
+          BUNDLE="src-tauri/target/universal-apple-darwin/release/bundle"
+          [ -d "$BUNDLE" ] || BUNDLE="src-tauri/target/release/bundle"
+          APP="$BUNDLE/macos/知了.app"
+          [ -d "$APP" ] || { echo "构建产物缺失: $APP"; exit 1; }
+          VERSION=$(python3 -c "import json; print(json.load(open('src-tauri/tauri.conf.json'))['version'])")
+          mkdir -p "$BUNDLE/dmg" release
+          if ! ls "$BUNDLE"/dmg/*.dmg >/dev/null 2>&1; then
+            rm -rf /tmp/zhiliao-dmg-stage && mkdir -p /tmp/zhiliao-dmg-stage
+            cp -R "$APP" /tmp/zhiliao-dmg-stage/
+            ln -s /Applications /tmp/zhiliao-dmg-stage/Applications
+            hdiutil create -volname "知了" -srcfolder /tmp/zhiliao-dmg-stage -ov -format UDZO "$BUNDLE/dmg/zhiliao_${VERSION}_universal.dmg"
+          fi
+          cp "$BUNDLE"/dmg/*.dmg release/
+          ls -lh release/
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release/*
+          body: |
+            知了 macOS 版（未签名）。
+
+            首次打开：右键点击应用 → 打开；或在终端执行 `xattr -cr /Applications/知了.app`。
+
+            本项目不内置任何 API Key；请在设置页自行配置 AI 服务商（支持 Ollama 本地免 Key）。
