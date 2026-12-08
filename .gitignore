@@ -20,3 +20,6 @@ src-tauri/binaries/*
 signing/
 *.jks
 *.keystore
+
+# Tauri 构建期生成的 assets（由 resources/ 复制而来，不入库）
+src-tauri/gen/android/app/src/main/assets/
