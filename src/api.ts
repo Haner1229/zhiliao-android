@@ -42,6 +42,7 @@ export interface TodayInfo {
 export const api = {
   today: () => invoke<TodayInfo>('get_today'),
   getAudioPath: (itemId: string) => invoke<string | null>('get_audio_path', { itemId }),
+  getAudioDataUrl: (itemId: string) => invoke<string | null>('get_audio_data_url', { itemId }),
   speak: (itemId: string, text: string, mastery: number, rate: number) =>
     invoke<string>('speak', { itemId, text, mastery, rate }),
   getImagePath: (itemId: string) => invoke<string | null>('get_image_path', { itemId }),

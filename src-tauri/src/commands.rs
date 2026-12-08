@@ -25,6 +25,35 @@ pub fn get_audio_path(item_id: String, app: tauri::AppHandle) -> Result<Option<S
     Ok(audio_path_for(&item_id, &app))
 }
 
+/// 把词条音频读成 data URL 返回前端，由 WebView 的 <audio> 播放。
+///
+/// 这是 Android 上发音的可靠通道：Rust 侧能同时读取私有目录真实文件与
+/// asset:// APK 资源；前端拿到 data URL 后直接播放，不依赖 Tauri 事件
+/// 权限（core:event:allow-listen）与 asset:// 协议在 WebView 的加载行为。
+#[tauri::command]
+pub fn get_audio_data_url(item_id: String, app: tauri::AppHandle) -> Result<Option<String>, String> {
+    let path = match audio_path_for(&item_id, &app) {
+        Some(p) => p,
+        None => return Ok(None),
+    };
+    let p = std::path::PathBuf::from(&path);
+
+    // Android：resolve_resource 返回 asset://localhost/... URI，需 fs 插件读取。
+    #[cfg(target_os = "android")]
+    let bytes = {
+        use tauri_plugin_fs::FsExt;
+        app.fs().read(&p).map_err(|e| format!("读取音频资源失败：{}", e))?
+    };
+
+    // 桌面：真实文件系统路径。
+    #[cfg(not(target_os = "android"))]
+    let bytes = std::fs::read(&p).map_err(|e| format!("读取音频文件失败：{}", e))?;
+
+    use base64::Engine;
+    let b64 = base64::engine::general_purpose::STANDARD.encode(&bytes);
+    Ok(Some(format!("data:audio/mpeg;base64,{}", b64)))
+}
+
 /// 计算实际语速。用户选定档位（rate>0）优先；rate<=0 表示自动，按掌握度调速。
 pub fn resolve_speak_rate(mastery: i32, rate: f64) -> f64 {
     if rate > 0.0 { return rate; }

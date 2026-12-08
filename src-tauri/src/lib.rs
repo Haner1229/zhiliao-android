@@ -46,6 +46,7 @@ pub fn run() {
             commands::get_due_items,
             commands::get_family,
             commands::get_audio_path,
+            commands::get_audio_data_url,
             commands::speak,
             commands::get_image_path,
             commands::submit_binary,

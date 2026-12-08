@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { convertFileSrc } from '@tauri-apps/api/core';
-import { listen } from '@tauri-apps/api/event';
 import { api, TodayInfo, VocabItem, ReviewInfo, ContextQuiz, DefinitionQuiz } from './api';
 
 type View = 'today' | 'learn' | 'train' | 'read' | 'output' | 'settings';
@@ -83,23 +82,6 @@ function SegBar<T extends string>({ options, value, onChange }: { options: [T, s
 // Android 发音桥接：Rust 发 zhiliao-speak 事件，WebView 用 Audio / speechSynthesis 播放。
 // 桌面端仍由原生 afplay/say 播放，不会发此事件。
 let speakAudio: HTMLAudioElement | undefined;
-let speakUnlisten: (() => void) | undefined;
-function ensureSpeakListener() {
-  if (speakUnlisten) return;
-  listen<{ kind: 'audio' | 'tts'; url?: string; text?: string; rate: number }>('zhiliao-speak', (e) => {
-    const p = e.payload;
-    try {
-      if (p.kind === 'audio' && p.url) {
-        if (speakAudio) { speakAudio.pause(); speakAudio.currentTime = 0; }
-        speakAudio = new Audio(p.url);
-        speakAudio.playbackRate = Math.max(0.5, Math.min(2, p.rate || 1));
-        void speakAudio.play().catch(() => fallbackTts(p.text || '', p.rate));
-      } else {
-        fallbackTts(p.text || '', p.rate);
-      }
-    } catch { /* 播放失败静默 */ }
-  }).then(fn => { speakUnlisten = fn; }).catch(() => {});
-}
 function fallbackTts(text: string, rate: number) {
   if (!text || !('speechSynthesis' in window)) return;
   window.speechSynthesis.cancel();
@@ -128,23 +110,52 @@ function WordImage({ itemId }: { itemId: string }) {
   return <img className="word-image" src={url} alt="词条配图" onError={() => setBroken(true)} />;
 }
 
+// Android WebView 的 userAgent 含 "Android"；桌面端走原生 afplay/say。
+const isAndroid = typeof navigator !== 'undefined' && /Android/i.test(navigator.userAgent);
+
 function SpeakButton({ itemId, word, mastery }: { itemId: string; word: string; mastery?: number }) {
   const [playing, setPlaying] = useState(false);
   const timer = useRef<number | undefined>(undefined);
   useEffect(() => () => { if (timer.current) window.clearTimeout(timer.current); }, []);
+  const markPlaying = () => {
+    setPlaying(true);
+    if (timer.current) window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setPlaying(false), 1400);
+  };
   const play = async () => {
     try {
-      ensureSpeakListener();
       // 每次播放前读取当前语速设置，保证改设置后立即生效
       let rate = 0; // 0=自动（按掌握度）
       try {
         const s = await api.getSettings();
         if (s.speech_rate) rate = Number(s.speech_rate) || 0;
       } catch { /* 读不到则用自动 */ }
-      await api.speak(itemId, word, mastery ?? 0, rate);
-      setPlaying(true);
-      if (timer.current) window.clearTimeout(timer.current);
-      timer.current = window.setTimeout(() => setPlaying(false), 1400);
+      const resolved = rate > 0 ? rate : (mastery === 0 ? 0.82 : mastery === 1 ? 0.90 : 1.0);
+
+      if (isAndroid) {
+        // Android：Rust 把音频读成 data URL 直接返回，前端 <audio> 播放。
+        // 不依赖 Tauri 事件监听（空 capability 会拒绝 listen）与 asset:// 协议。
+        let dataUrl: string | null = null;
+        try { dataUrl = await api.getAudioDataUrl(itemId); } catch { /* 走 TTS 兜底 */ }
+        if (dataUrl) {
+          if (speakAudio) { speakAudio.pause(); }
+          speakAudio = new Audio(dataUrl);
+          speakAudio.playbackRate = Math.max(0.5, Math.min(2, resolved));
+          try {
+            await speakAudio.play();
+          } catch {
+            // 播放被拦截则改用 TTS
+            fallbackTts(word, resolved);
+          }
+        } else {
+          // 无预置音频（抽象词/语块）→ 系统 TTS
+          fallbackTts(word, resolved);
+        }
+      } else {
+        // 桌面：原生 afplay / say
+        await api.speak(itemId, word, mastery ?? 0, rate);
+      }
+      markPlaying();
     } catch {
       setPlaying(false);
     }
@@ -334,7 +345,6 @@ function TodayView({ today, go }: { today: TodayInfo | null; go: (v: View) => vo
   useEffect(() => { api.getStats().then(setStats).catch(() => {}); }, [today]);
   return (
     <>
-      <h2 className="page-title">今天</h2>
       <div className="card">
         <div className="progress-head">
           <span className="progress-big">{Math.round((today?.progress ?? 0) * 100)}%</span>
@@ -639,7 +649,6 @@ function ReadView({ showToast }: { showToast: (m: string) => void }) {
 
   return (
     <>
-      <h2 className="page-title">阅读</h2>
       <div className="card">
         <div className="read-toolbar">
           <input className="field" style={{ width: 200 }} placeholder="主题（可选，中英文均可）" value={theme}
@@ -711,7 +720,6 @@ function OutputView({ showToast }: { showToast: (m: string) => void }) {
 
   return (
     <>
-      <h2 className="page-title">输出</h2>
       <div className="card">
         <div className="read-toolbar">
           <span className="tiny">情境 {idx + 1}/{SITUATIONS.length}</span>
@@ -853,7 +861,6 @@ function SettingsView({ showToast, appearance, changeAppearance }: {
 
   return (
     <>
-      <h2 className="page-title">设置</h2>
       <div className="card">
         <div className="set-row"><div><label>每日新词上限</label><small>先还清到期复习卡，再注入新词</small></div>
           <div className="stepper"><button onClick={() => { const v=Math.max(5,limit-5); setLimit(v); api.setSetting('daily_new_limit', String(v)).catch(()=>{}); }}>−</button><span>{limit}</span><button onClick={() => { const v=Math.min(50,limit+5); setLimit(v); api.setSetting('daily_new_limit', String(v)).catch(()=>{}); }}>+</button></div></div>
