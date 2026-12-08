@@ -14,7 +14,8 @@ const TAB_OF_VIEW: Record<View, TabKey> = {
 const TAB_LABEL: Record<TabKey, string> = { study: '学习', apply: '应用', mine: '我的' };
 const TAB_ICON: Record<TabKey, string> = {
   study: 'M4 5h16v14H4zM8 9h8M8 13h6',
-  apply: 'M4 4h7a3 3 0 013 3v13a3 3 0 00-3-3H4zM20 4h-3a3 3 0 00-3 3v13a3 3 0 013-3h3z',
+  // 展开的书（book-open）：中缝 + 左右两页
+  apply: 'M12 6.5C10.2 5.2 7.9 4.6 5 4.6v13.2c2.9 0 5.2.6 7 1.9 1.8-1.3 4.1-1.9 7-1.9V4.6c-2.9 0-5.2.6-7 1.9zM12 6.5v13.2',
   mine: 'M12 9a3 3 0 100 6 3 3 0 000-6zM19 12a7 7 0 00-.1-1l2-1.6-2-3.4-2.4 1a7 7 0 00-1.7-1L14.5 3h-5l-.3 2.9a7 7 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7 7 0 000 2l-2 1.6 2 3.4 2.4-1a7 7 0 001.7 1l.3 2.9h5l.3-2.9a7 7 0 001.7-1l2.4 1 2-3.4-2-1.6a7 7 0 00.1-1z',
 };
 

@@ -17,10 +17,10 @@
   --danger: #FF7A6E; --danger-soft: #3A2220; --warning: #E5B567;
   --m1: #6EA8FF; --m2: #4FD1C5; --m3: #63D68B; --rail-bg: #3A3A3C;
 }
-* { box-sizing: border-box; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 body {
   margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
-  font-size: 13px; line-height: 1.5; color: var(--primary); background: var(--window);
+  font-size: 13px; line-height: 1.55; color: var(--primary); background: var(--window);
   -webkit-font-smoothing: antialiased; user-select: none;
 }
 /* 动态字体：随系统「更大字体」设置放大正文，保持可读性 */
@@ -126,7 +126,7 @@ h3.section { font-size: 15px; font-weight: 600; margin: 28px 0 10px; }
 .segmented { display: inline-flex; flex: none; background: var(--inset); border-radius: 8px; padding: 3px; gap: 2px; }
 .segmented button { height: 28px; padding: 0 14px; border: 0; background: transparent; border-radius: 6px; font-size: 12px;
   white-space: nowrap; flex: none; }
-.segmented button.active { background: var(--card); box-shadow: 0 1px 3px rgba(0,0,0,.1); font-weight: 600; }
+.segmented button.active { background: var(--accent); color: var(--accent-text); box-shadow: 0 1px 3px rgba(0,0,0,.12); font-weight: 600; }
 .blank { display: inline-block; min-width: 90px; border-bottom: 2px solid var(--accent); color: var(--accent); }
 .inline-toggle { margin-left: 8px; padding: 1px 7px; border: 1px solid var(--separator); border-radius: 10px; background: var(--card); color: var(--accent); font-size: 11px;
   white-space: nowrap; flex: none; }
@@ -222,25 +222,41 @@ h3.section { font-size: 15px; font-weight: 600; margin: 28px 0 10px; }
 .tabbar-item { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border: 0; background: transparent; color: var(--secondary); font-size: 11px; padding: 6px 0; cursor: pointer; }
 .tabbar-item.active { color: var(--accent); }
 .tabbar-item.active svg { stroke: var(--accent); }
-.segbar { display: flex; background: var(--card); border-radius: 9px; padding: 2px; gap: 2px; }
-.segbar button { flex: 1; min-height: 34px; border: 0; background: transparent; color: var(--secondary); font-size: 12px; border-radius: 7px; cursor: pointer; }
-.segbar button.active { background: var(--window); color: var(--primary); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.segbar { display: flex; background: var(--rail-bg); border-radius: 10px; padding: 3px; gap: 3px; }
+.segbar button { flex: 1; min-height: 36px; border: 0; background: transparent; color: var(--secondary); font-size: 13px; border-radius: 8px; cursor: pointer; }
+.segbar button.active { background: var(--accent); color: var(--accent-text); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
 
 @media (max-width: 700px) {
-  .app { display: block; height: 100dvh; padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+  .app { display: block; height: 100dvh; padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
   .sidebar, .inspector { display: none; }
-  .main { display: flex; flex-direction: column; height: calc(100dvh - 56px - env(safe-area-inset-bottom)); }
-  .titlebar { height: 50px; padding-top: env(safe-area-inset-top); padding-left: 16px; background: var(--window); }
-  .titlebar h1 { font-size: 20px; font-weight: 600; }
-  .mobile-seg { display: block; padding: 8px 14px 4px; background: var(--window); }
-  .content { padding: 10px 14px 24px; }
+  .main { display: flex; flex-direction: column; height: calc(100dvh - 60px - env(safe-area-inset-bottom)); }
+  /* 标题栏：高度 = 安全区 + 内容高度，避免标题被状态栏裁切 */
+  .titlebar { height: auto; min-height: calc(52px + env(safe-area-inset-top)); padding: env(safe-area-inset-top) 16px 0; background: var(--window); }
+  .titlebar h1 { font-size: 22px; font-weight: 600; line-height: 1.3; }
+  .mobile-seg { display: block; padding: 10px 14px 6px; background: var(--window); }
+  .content { padding: 12px 14px 24px; }
   .content-inner { max-width: 100%; }
-  .tabbar { display: flex; }
+  .tabbar { height: calc(60px + env(safe-area-inset-bottom)); }
+  .tabbar-item { font-size: 12px; }
   /* 触控目标：≥44px */
   .btn, .speak-btn, .mode-btn, .nav-item, .segbar button, .tabbar-item { min-height: 44px; }
-  .page-title { font-size: 24px; }
-  .card { border-radius: 14px; }
-  .toast { bottom: calc(70px + env(safe-area-inset-bottom)); }
+  /* 全局字号放大一档 */
+  body { font-size: 15px; }
+  .page-title { font-size: 27px; }
+  p.sub, .tiny { font-size: 13px; }
+  .card { border-radius: 14px; padding: 16px; }
+  .btn { font-size: 14px; }
+  .field { font-size: 15px; height: 44px; }
+  /* 分段控件字号放大 */
+  .segmented button { font-size: 13px; height: 34px; }
+  /* 说明文字与按钮挤在一起时，控件另起一行并左对齐 */
+  .set-row { flex-wrap: wrap; row-gap: 10px; }
+  .set-row > :first-child { flex-basis: 100%; }
+  .set-row > :last-child { margin-left: 0; }
+  .set-row label { font-size: 15px; }
+  .set-row small { font-size: 12px; }
+  .set-row .btn-row { flex-wrap: wrap; margin-top: 0; }
+  .toast { bottom: calc(74px + env(safe-area-inset-bottom)); }
   .sheet { width: calc(100% - 28px); padding: 18px; }
   /* 学习/训练页的左右并排布局改为单列 */
   .learn-body, .train-body { flex-direction: column; }
