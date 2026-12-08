@@ -80,11 +80,10 @@ pub fn media_path(app: &tauri::AppHandle, sub: &str, file_name: &str) -> Option<
 /// 把路径转成前端 asset:// URL（Tauri assetProtocol）。
 pub fn to_asset_url(path: &PathBuf) -> String {
     let p = path.to_string_lossy().replace('\\', "/");
-    let normalized = if p.starts_with('/') { p } else { format!("/{}", p) };
-    // asset://localhost/ 已自带协议时不要重复拼接
-    if normalized.starts_with("asset://") {
-        normalized
-    } else {
-        format!("asset://localhost{}", normalized)
+    // Android 上 resolve_resource 已返回 asset://localhost/... URI，直接透传
+    if p.starts_with("asset://") {
+        return p;
     }
+    let normalized = if p.starts_with('/') { p } else { format!("/{}", p) };
+    format!("asset://localhost{}", normalized)
 }

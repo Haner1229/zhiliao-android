@@ -78,18 +78,11 @@ pub fn speak(item_id: String, text: String, mastery: i32, rate: f64, app: tauri:
 /// 文件名 item_id.webp，放在 resource_dir/resources/images/ 或 resource_dir/images/。
 #[tauri::command]
 pub fn get_image_path(item_id: String, app: tauri::AppHandle) -> Result<Option<String>, String> {
-    let dir = app.path().resource_dir().map_err(|e| e.to_string())?;
+    // Android 上 bundle 图片是 asset:// URI，不能用 exists() 判断；
+    // 直接拼出路径交给前端，加载失败由 <img onError> 兜底显示占位。
     let name = format!("{}.webp", item_id);
-    let candidates = [
-        dir.join("resources").join("images").join(&name),
-        dir.join("images").join(&name),
-    ];
-    for p in candidates.iter() {
-        if p.exists() {
-            return Ok(Some(p.to_string_lossy().to_string()));
-        }
-    }
-    Ok(None)
+    Ok(crate::platform::media_path(&app, "images", &name)
+        .map(|p| p.to_string_lossy().to_string()))
 }
 
 pub type Db = Mutex<rusqlite::Connection>;

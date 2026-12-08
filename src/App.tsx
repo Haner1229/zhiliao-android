@@ -122,7 +122,9 @@ function WordImage({ itemId }: { itemId: string }) {
   if (!path || broken) {
     return <div className="placeholder-img">抽象词或语块 · 不配图，用例句理解</div>;
   }
-  return <img className="word-image" src={convertFileSrc(path)} alt="词条配图" onError={() => setBroken(true)} />;
+  // Android 后端直接返回 asset://localhost/... URI，无需（也不能）再经 convertFileSrc 二次编码
+  const url = path.startsWith('asset://') ? path : convertFileSrc(path);
+  return <img className="word-image" src={url} alt="词条配图" onError={() => setBroken(true)} />;
 }
 
 function SpeakButton({ itemId, word, mastery }: { itemId: string; word: string; mastery?: number }) {
