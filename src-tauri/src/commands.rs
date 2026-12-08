@@ -4,21 +4,20 @@ use crate::scheduler;
 use rusqlite::params;
 use serde::{Deserialize, Serialize};
 use std::sync::Mutex;
+#[cfg(not(target_os = "android"))]
 use std::process::{Child, Command, Stdio};
 use tauri::{State, Manager};
 
 /// 当前正在播放的音频子进程；再次点击时先停掉，避免声音叠加。
+#[cfg(not(target_os = "android"))]
 static SPEAKER: Mutex<Option<Child>> = Mutex::new(None);
 
-/// 音频文件名为 item_id.mp3，放在 resource_dir/audio/ 或 resource_dir/resources/audio/。
+/// 音频文件名为 item_id.mp3。Android 上资源已落地到应用私有目录，
+/// 桌面版仍在 bundle 资源目录，统一由 platform::media_path 解析。
 fn audio_path_for(item_id: &str, app: &tauri::AppHandle) -> Option<String> {
-    let dir = app.path().resource_dir().ok()?;
     let name = format!("{}.mp3", item_id);
-    let candidates = [
-        dir.join("resources").join("audio").join(&name),
-        dir.join("audio").join(&name),
-    ];
-    candidates.iter().find(|p| p.exists()).map(|p| p.to_string_lossy().to_string())
+    crate::platform::media_path(app, "audio", &name)
+        .map(|p| p.to_string_lossy().to_string())
 }
 
 #[tauri::command]
@@ -32,10 +31,11 @@ pub fn resolve_speak_rate(mastery: i32, rate: f64) -> f64 {
     match mastery { 0 => 0.82, 1 => 0.90, _ => 1.0 }
 }
 
-/// 播放词条发音。优先播放预生成 mp3；缺失时用 macOS 系统英语语音合成兜底。
-/// 直接在原生侧播放，绕开 WKWebView 对本地绝对路径音频的限制。
+/// 播放词条发音。优先播放预生成 mp3；缺失时用系统 TTS 兜底。
+/// 桌面：afplay / say；Android：MediaPlayer / TextToSpeech（Kotlin 插件，见 android 目录）。
 #[tauri::command]
 pub fn speak(item_id: String, text: String, mastery: i32, rate: f64, app: tauri::AppHandle) -> Result<String, String> {
+    #[cfg(not(target_os = "android"))]
     if let Ok(mut guard) = SPEAKER.lock() {
         if let Some(mut child) = guard.take() {
             let _ = child.kill();
@@ -43,20 +43,35 @@ pub fn speak(item_id: String, text: String, mastery: i32, rate: f64, app: tauri:
         }
     }
     let rate: f64 = resolve_speak_rate(mastery, rate);
-    let mut cmd = if let Some(path) = audio_path_for(&item_id, &app) {
-        let mut c = Command::new("/usr/bin/afplay");
-        c.arg("-r").arg(rate.to_string()).arg("-q").arg("1").arg(path);
-        c
-    } else {
-        let wpm = (150.0 * rate).round() as i32;
-        let mut c = Command::new("/usr/bin/say");
-        c.arg("-v").arg("Samantha").arg("-r").arg(wpm.to_string()).arg(&text);
-        c
-    };
-    cmd.stdout(Stdio::null()).stderr(Stdio::null());
-    let child = cmd.spawn().map_err(|e| format!("播放失败：{}", e))?;
-    if let Ok(mut guard) = SPEAKER.lock() { *guard = Some(child); }
-    Ok("playing".to_string())
+    let audio = audio_path_for(&item_id, &app);
+
+    #[cfg(target_os = "android")]
+    {
+        // Android 侧由 Kotlin 插件完成播放；Rust 仅负责找到音频路径并下发参数。
+        // 插件未就绪时降级为通过前端 WebView 的 speechSynthesis，返回 fallback 由 App.tsx 处理。
+        if let Some(path) = audio {
+            return crate::android_audio::play_audio(&app, &path, rate);
+        }
+        return crate::android_audio::play_tts(&app, &text, rate);
+    }
+
+    #[cfg(not(target_os = "android"))]
+    {
+        let mut cmd = if let Some(path) = audio {
+            let mut c = Command::new("/usr/bin/afplay");
+            c.arg("-r").arg(rate.to_string()).arg("-q").arg("1").arg(path);
+            c
+        } else {
+            let wpm = (150.0 * rate).round() as i32;
+            let mut c = Command::new("/usr/bin/say");
+            c.arg("-v").arg("Samantha").arg("-r").arg(wpm.to_string()).arg(&text);
+            c
+        };
+        cmd.stdout(Stdio::null()).stderr(Stdio::null());
+        let child = cmd.spawn().map_err(|e| format!("播放失败：{}", e))?;
+        if let Ok(mut guard) = SPEAKER.lock() { *guard = Some(child); }
+        Ok("playing".to_string())
+    }
 }
 
 /// 返回配图文件的本地绝对路径（供前端 <img> 显示）。

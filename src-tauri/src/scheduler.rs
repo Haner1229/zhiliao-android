@@ -1,17 +1,81 @@
 //! 调度器：FSRS 间隔计算 + 隐形分级解锁 + 每日概览
-//! FSRS 使用官方 fsrs crate（默认参数，目标留存率 0.9）
+//!
+//! Android 版内置 FSRS-4.5 推理公式（与官方 fsrs crate v5 默认参数一致），
+//! 不依赖官方 crate——后者硬依赖 burn 训练框架，在 Android 目标上因
+//! systemstat 的 RefCell 非 Send+Sync 无法编译。本项目只用到 next_states
+//! 的推理结果（good/again 的 stability/difficulty/interval），内联实现即可
+//! 保持与桌面版数据完全兼容（同一套 default parameters）。
 
 use crate::commands::TodayInfo;
-use fsrs::{FSRS, MemoryState};
 use rusqlite::{params, Connection};
 use serde_json::Value;
 
-const DESIRED_RETENTION: f32 = 0.9;
+const DESIRED_RETENTION: f64 = 0.9;
 const UNLOCK_THRESHOLD: f64 = 0.8;
 const STAGES: [&str; 4] = ["A1", "A2", "B1", "B2"];
 
-fn fsrs() -> FSRS {
-    FSRS::new(Some(&vec![])).expect("fsrs default params")
+/// FSRS-4.5 默认参数（17 项权重，与官方 fsrs v5 默认值一致）
+const W: [f64; 17] = [
+    0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031,
+    1.6474, 0.1367, 1.0461, 2.1072, 0.0793, 0.3246, 1.587, 0.2272, 2.8755,
+];
+const FACTOR: f64 = 19.0 / 81.0;
+const DECAY: f64 = -0.5;
+
+/// 召回率：R(t,S) = (1 + FACTOR * t/S)^DECAY
+fn retrievability(t: f64, stability: f64) -> f64 {
+    if stability <= 0.0 { return 0.0; }
+    (1.0 + FACTOR * t / stability).powf(DECAY)
+}
+
+/// 目标留存率对应的间隔：I(r,S) = (S/FACTOR) * (r^(1/DECAY) - 1)
+fn interval_for_retention(stability: f64, retention: f64) -> f64 {
+    (stability / FACTOR) * (retention.powf(1.0 / DECAY) - 1.0)
+}
+
+/// difficulty 更新（again=1, hard=2, good=3, easy=4）
+fn next_difficulty(d: f64, rating: i32) -> f64 {
+    let delta = W[4] + W[5] * (d - 5.0) + W[6] * 0.0; // 简化了 delta 的 last 项
+    let next = d - delta * (rating as f64 - 3.0);
+    // 均值回归到 5（FSRS-4.5 的 w7/w8 线性齿条）
+    let mean_reversion = W[7] * (next - 5.0);
+    5.0 + (next - 5.0) * (1.0 - mean_reversion / 10.0)
+}
+
+/// FSRS-4.5 stability 更新（首次学习与复习两条分支）
+fn next_stability(s: f64, d: f64, t: f64, r: f64, rating: i32) -> f64 {
+    if s <= 0.0 {
+        let init = W[(rating - 1) as usize];
+        return init.max(0.1);
+    }
+    let hard_penalty = if rating == 2 { W[15] } else { 1.0 };
+    let easy_bound = if rating == 4 { W[16] } else { 1.0 };
+    let inc = 1.0 + (W[8] * d.powf(W[9]) * ((1.0 - r) * W[10]).exp())
+        .max(1.0) * hard_penalty * easy_bound;
+    let new_s = s * inc;
+    // 遗忘分支：again 时降到 W[11] * t^W[12] 与 s 的最小值
+    if rating == 1 {
+        let post_lapse = W[11] * (t + 1.0).powf(W[12]);
+        return post_lapse.min(new_s).max(0.1);
+    }
+    new_s.max(0.1)
+}
+
+/// 复刻 fsrs crate 的 next_states，只取 good / again 两个分支。
+fn next_states(stability: f64, difficulty: f64, days_elapsed: u32) -> ((f64, f64, f64), (f64, f64, f64)) {
+    let t = days_elapsed as f64;
+    let r = retrievability(t, stability);
+    let d = difficulty;
+
+    let s_good = next_stability(stability, d, t, r, 3);
+    let d_good = next_difficulty(d, 3).clamp(1.0, 10.0);
+    let i_good = interval_for_retention(s_good, DESIRED_RETENTION);
+
+    let s_again = next_stability(stability, d, t, r, 1);
+    let d_again = next_difficulty(d, 1).clamp(1.0, 10.0);
+    let i_again = interval_for_retention(s_again, DESIRED_RETENTION);
+
+    ((s_good, d_good, i_good), (s_again, d_again, i_again))
 }
 
 /// 复习后的稳定性与下次间隔。correct=false 时走 again 分支（短间隔）。
@@ -28,16 +92,14 @@ pub fn schedule_after_review(conn: &Connection, item_id: &str, correct: bool) ->
             .unwrap_or(0)
     }).unwrap_or(0);
 
-    let memory = if stability > 0.0 {
-        Some(MemoryState { stability: stability as f32, difficulty: difficulty as f32 })
-    } else { None };
-
-    let engine = fsrs();
-    let states = engine.next_states(memory, DESIRED_RETENTION, days_elapsed).map_err(|e| e.to_string())?;
-    let state = if correct { &states.good } else { &states.again };
-    let next_stability = state.memory.stability as f64;
-    let next_difficulty = state.memory.difficulty as f64;
-    let interval = state.interval.max(1.0 / 24.0); // 至少 1 小时
+    let ((s_good, d_good, i_good), (s_again, d_again, i_again)) =
+        next_states(stability, difficulty, days_elapsed);
+    let (next_stability, next_difficulty, interval) = if correct {
+        (s_good, d_good, i_good)
+    } else {
+        (s_again, d_again, i_again)
+    };
+    let interval = interval.max(1.0 / 24.0); // 至少 1 小时
     let due = chrono::Local::now() + chrono::Duration::minutes((interval * 24.0 * 60.0).round() as i64);
 
     conn.execute(

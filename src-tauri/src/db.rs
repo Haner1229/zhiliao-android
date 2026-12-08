@@ -177,14 +177,11 @@ pub fn open(app: &tauri::AppHandle) -> Connection {
 /// 挂载预置内容包为只读库 `pack`。包不存在时静默跳过，保持 App 可启动。
 /// 路径来自应用资源目录，只含生成器写入的标识符，但仍转义单引号防御注入。
 pub fn attach_content_pack(conn: &Connection, app: &tauri::AppHandle) {
-    if let Some(dir) = app.path().resource_dir().ok() {
-        let pack = dir.join("resources").join("content_pack.db");
-        if pack.exists() {
-            let escaped = pack.to_string_lossy().replace('\'', "''");
-            let sql = format!("ATTACH DATABASE '{}' AS pack", escaped);
-            if let Err(e) = conn.execute_batch(&sql) {
-                eprintln!("[zhiliao] content pack attach skipped: {}", e);
-            }
+    if let Some(pack) = crate::platform::content_pack_path(app) {
+        let escaped = pack.to_string_lossy().replace('\'', "''");
+        let sql = format!("ATTACH DATABASE '{}' AS pack", escaped);
+        if let Err(e) = conn.execute_batch(&sql) {
+            eprintln!("[zhiliao] content pack attach skipped: {}", e);
         }
     }
 }

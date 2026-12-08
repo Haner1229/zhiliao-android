@@ -215,3 +215,33 @@ h3.section { font-size: 15px; font-weight: 600; margin: 28px 0 10px; }
 .sheet input[type=checkbox] { width: auto; height: auto; margin-right: 5px; }
 .sheet .tiny label { display: inline-flex; align-items: center; margin: 0 14px 0 0; color: var(--secondary); }
 .sheet .btn-row { margin-top: 20px; }
+
+/* ===== Android 移动端：三栏导航 + 竖屏 ===== */
+.tabbar, .mobile-seg { display: none; }
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--window); border-top: 1px solid var(--separator); display: flex; align-items: stretch; }
+.tabbar-item { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; border: 0; background: transparent; color: var(--secondary); font-size: 11px; padding: 6px 0; cursor: pointer; }
+.tabbar-item.active { color: var(--accent); }
+.tabbar-item.active svg { stroke: var(--accent); }
+.segbar { display: flex; background: var(--card); border-radius: 9px; padding: 2px; gap: 2px; }
+.segbar button { flex: 1; min-height: 34px; border: 0; background: transparent; color: var(--secondary); font-size: 12px; border-radius: 7px; cursor: pointer; }
+.segbar button.active { background: var(--window); color: var(--primary); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+
+@media (max-width: 700px) {
+  .app { display: block; height: 100dvh; padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+  .sidebar, .inspector { display: none; }
+  .main { display: flex; flex-direction: column; height: calc(100dvh - 56px - env(safe-area-inset-bottom)); }
+  .titlebar { height: 50px; padding-top: env(safe-area-inset-top); padding-left: 16px; background: var(--window); }
+  .titlebar h1 { font-size: 20px; font-weight: 600; }
+  .mobile-seg { display: block; padding: 8px 14px 4px; background: var(--window); }
+  .content { padding: 10px 14px 24px; }
+  .content-inner { max-width: 100%; }
+  .tabbar { display: flex; }
+  /* 触控目标：≥44px */
+  .btn, .speak-btn, .mode-btn, .nav-item, .segbar button, .tabbar-item { min-height: 44px; }
+  .page-title { font-size: 24px; }
+  .card { border-radius: 14px; }
+  .toast { bottom: calc(70px + env(safe-area-inset-bottom)); }
+  .sheet { width: calc(100% - 28px); padding: 18px; }
+  /* 学习/训练页的左右并排布局改为单列 */
+  .learn-body, .train-body { flex-direction: column; }
+}

@@ -99,9 +99,6 @@ export const api = {
   getStats: () => invoke<Stats>('get_stats'),
   exportData: () => invoke<string>('export_data'),
   importData: (json: string) => invoke<{reviews_imported:number;reviews_skipped:number;sentences_imported:number}>('import_data', { json }),
-  // 语音输入
-  asrStart: (locale = 'en-US') => invoke<string>('asr_start', { locale }),
-  asrStop: () => invoke<string>('asr_stop'),
 };
 
 export interface ContextQuiz {

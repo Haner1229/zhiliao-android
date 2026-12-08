@@ -7,7 +7,9 @@ mod ai_commands;
 mod content;
 mod content_pack;
 mod content_commands;
-mod asr;
+mod platform;
+#[cfg(target_os = "android")]
+mod android_audio;
 mod adaptive;
 
 use tauri::Manager;
@@ -15,18 +17,28 @@ use tauri::Manager;
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .plugin(tauri_plugin_fs::init())
         .setup(|app| {
             let handle = app.handle();
+            // Android 上 bundle resources 是 APK assets，需先落地到应用私有目录，
+            // 否则 ATTACH DATABASE / std::fs 无法读取内容包与词种子。
+            if let Err(e) = platform::ensure_bundled_assets(handle) {
+                eprintln!("[zhiliao] bundled assets prepare failed: {}", e);
+            }
+            // Android 上密钥改存应用私有目录（无 ~/Library 概念）
+            #[cfg(target_os = "android")]
+            if let Ok(dir) = handle.path().app_data_dir() {
+                ai_router::init_keys_dir(dir);
+            }
             let conn = db::open(handle);
-            // 首次启动导入词库种子（从应用资源目录读取）
-            let seed = handle.path().resource_dir().ok().map(|d| d.join("resources").join("vocab_seed.tsv"));
+            // 首次启动导入词库种子（统一从 platform 解析出的可读路径读取）
+            let seed = platform::seed_path(handle);
             match db::import_seed_if_empty(&conn, seed) {
                 Ok(n) if n > 0 => eprintln!("[zhiliao] imported {} vocab items", n),
                 Ok(_) => {}
                 Err(e) => eprintln!("[zhiliao] seed import skipped: {}", e),
             }
             app.manage(std::sync::Mutex::new(conn));
-            app.manage(asr::AsrState { child: std::sync::Mutex::new(None) });
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
@@ -71,8 +83,6 @@ pub fn run() {
             content_commands::get_stats,
             content_commands::export_data,
             content_commands::import_data,
-            asr::asr_start,
-            asr::asr_stop,
         ])
         .run(tauri::generate_context!())
         .expect("error while running zhiliao");

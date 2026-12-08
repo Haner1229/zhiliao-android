@@ -34,7 +34,7 @@
   "bundle": {
     "active": true,
     "targets": "all",
-    "resources": ["resources/**/*"],
+    "resources": { "resources/": "" },
     "icon": ["icons/icon.png"]
   }
 }

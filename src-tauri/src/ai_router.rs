@@ -108,7 +108,20 @@ use std::fs;
 use std::os::unix::fs::PermissionsExt;
 use std::path::PathBuf;
 
+/// Android 上由 lib.rs setup 注入 app_data_dir；桌面为 None 时沿用原 macOS 路径。
+static ANDROID_DATA_DIR: std::sync::OnceLock<PathBuf> = std::sync::OnceLock::new();
+
+pub fn init_keys_dir(dir: PathBuf) {
+    let _ = ANDROID_DATA_DIR.set(dir);
+}
+
 fn keys_path() -> PathBuf {
+    #[cfg(target_os = "android")]
+    {
+        if let Some(dir) = ANDROID_DATA_DIR.get() {
+            return dir.join("ai_keys.json");
+        }
+    }
     let home = std::env::var("HOME").unwrap_or_else(|_| "/tmp".to_string());
     let new_path = PathBuf::from(&home).join("Library/Application Support/com.zhiliao.app/ai_keys.json");
     // 迁移旧标识目录下的密钥文件，保持权限 600。

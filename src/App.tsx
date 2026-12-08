@@ -1,9 +1,22 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { convertFileSrc } from '@tauri-apps/api/core';
+import { listen } from '@tauri-apps/api/event';
 import { api, TodayInfo, VocabItem, ReviewInfo, ContextQuiz, DefinitionQuiz } from './api';
 
 type View = 'today' | 'learn' | 'train' | 'read' | 'output' | 'settings';
+type TabKey = 'study' | 'apply' | 'mine';
 type Appearance = 'auto' | 'light' | 'dark';
+
+const TAB_OF_VIEW: Record<View, TabKey> = {
+  today: 'study', learn: 'study', train: 'study',
+  read: 'apply', output: 'apply', settings: 'mine',
+};
+const TAB_LABEL: Record<TabKey, string> = { study: '学习', apply: '应用', mine: '我的' };
+const TAB_ICON: Record<TabKey, string> = {
+  study: 'M4 5h16v14H4zM8 9h8M8 13h6',
+  apply: 'M4 4h7a3 3 0 013 3v13a3 3 0 00-3-3H4zM20 4h-3a3 3 0 00-3 3v13a3 3 0 013-3h3z',
+  mine: 'M12 9a3 3 0 100 6 3 3 0 000-6zM19 12a7 7 0 00-.1-1l2-1.6-2-3.4-2.4 1a7 7 0 00-1.7-1L14.5 3h-5l-.3 2.9a7 7 0 00-1.7 1l-2.4-1-2 3.4 2 1.6a7 7 0 000 2l-2 1.6 2 3.4 2.4-1a7 7 0 001.7 1l.3 2.9h5l.3-2.9a7 7 0 001.7-1l2.4 1 2-3.4-2-1.6a7 7 0 00.1-1z',
+};
 
 // 品牌标记：定稿眨眼 logo 简化版
 function BrandMark() {
@@ -40,8 +53,62 @@ function Icon({ name }: { name: string }) {
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d={icons[name]} /></svg>;
 }
 
-// 发音播放按钮：由原生侧播放预生成音频（缺失时系统语音兜底）。
-// WKWebView 不能直接播放本地绝对路径，因此不再使用浏览器 Audio。
+// 底部三栏导航（学习 / 应用 / 我的）
+function TabBar({ active, onChange }: { active: TabKey; onChange: (t: TabKey) => void }) {
+  const order: TabKey[] = ['study', 'apply', 'mine'];
+  return (
+    <nav className="tabbar">
+      {order.map(t => (
+        <button key={t} className={`tabbar-item ${active === t ? 'active' : ''}`} onClick={() => onChange(t)}>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d={TAB_ICON[t]} /></svg>
+          <span>{TAB_LABEL[t]}</span>
+        </button>
+      ))}
+    </nav>
+  );
+}
+
+// 顶部分段控件：在二级页面间切换
+function SegBar<T extends string>({ options, value, onChange }: { options: [T, string][]; value: T; onChange: (v: T) => void }) {
+  return (
+    <div className="segbar">
+      {options.map(([k, label]) => (
+        <button key={k} className={value === k ? 'active' : ''} onClick={() => onChange(k)}>{label}</button>
+      ))}
+    </div>
+  );
+}
+
+// Android 发音桥接：Rust 发 zhiliao-speak 事件，WebView 用 Audio / speechSynthesis 播放。
+// 桌面端仍由原生 afplay/say 播放，不会发此事件。
+let speakAudio: HTMLAudioElement | undefined;
+let speakUnlisten: (() => void) | undefined;
+function ensureSpeakListener() {
+  if (speakUnlisten) return;
+  listen<{ kind: 'audio' | 'tts'; url?: string; text?: string; rate: number }>('zhiliao-speak', (e) => {
+    const p = e.payload;
+    try {
+      if (p.kind === 'audio' && p.url) {
+        if (speakAudio) { speakAudio.pause(); speakAudio.currentTime = 0; }
+        speakAudio = new Audio(p.url);
+        speakAudio.playbackRate = Math.max(0.5, Math.min(2, p.rate || 1));
+        void speakAudio.play().catch(() => fallbackTts(p.text || '', p.rate));
+      } else {
+        fallbackTts(p.text || '', p.rate);
+      }
+    } catch { /* 播放失败静默 */ }
+  }).then(fn => { speakUnlisten = fn; }).catch(() => {});
+}
+function fallbackTts(text: string, rate: number) {
+  if (!text || !('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = Math.max(0.5, Math.min(2, rate || 1));
+  window.speechSynthesis.speak(u);
+}
+
+// 发音播放按钮：桌面由原生侧播放；Android 通过事件由 WebView 播放。
 function WordImage({ itemId }: { itemId: string }) {
   const [path, setPath] = useState<string | null>(null);
   const [broken, setBroken] = useState(false);
@@ -64,6 +131,7 @@ function SpeakButton({ itemId, word, mastery }: { itemId: string; word: string; 
   useEffect(() => () => { if (timer.current) window.clearTimeout(timer.current); }, []);
   const play = async () => {
     try {
+      ensureSpeakListener();
       // 每次播放前读取当前语速设置，保证改设置后立即生效
       let rate = 0; // 0=自动（按掌握度）
       try {
@@ -121,6 +189,17 @@ export default function App() {
     setView(v);
     if (v === 'learn' || v === 'train') await loadItems();
   };
+
+  // 底部三栏切换：每栏记住上次所在的二级页面
+  const [studySub, setStudySub] = useState<'today'|'learn'|'train'>('today');
+  const [applySub, setApplySub] = useState<'read'|'output'>('read');
+  const switchTab = (t: TabKey) => {
+    if (t === 'study') go(studySub);
+    else if (t === 'apply') go(applySub);
+    else go('settings');
+  };
+  const selectStudy = (v: 'today'|'learn'|'train') => { setStudySub(v); go(v); };
+  const selectApply = (v: 'read'|'output') => { setApplySub(v); go(v); };
 
   const current = items[pos];
 
@@ -199,8 +278,16 @@ export default function App() {
 
       <div className="main">
         <div className="titlebar">
-          <h1>{{today:'今天',learn:'学习',train:'训练',read:'阅读',output:'输出',settings:'设置'}[view]}</h1>
+          <h1>{{today:'知了',learn:'卡片',train:'训练',read:'阅读',output:'输出',settings:'我的'}[view]}</h1>
           <div className="spacer" />
+        </div>
+        <div className="mobile-seg">
+          {(view === 'today' || view === 'learn' || view === 'train') &&
+            <SegBar value={view as 'today'|'learn'|'train'} onChange={selectStudy}
+              options={[['today','今日'],['learn','卡片'],['train','训练']]} />}
+          {(view === 'read' || view === 'output') &&
+            <SegBar value={view as 'read'|'output'} onChange={selectApply}
+              options={[['read','阅读'],['output','输出']]} />}
         </div>
         <div className="content">
           <div className="content-inner">
@@ -233,6 +320,7 @@ export default function App() {
           <div className="kv"><span>复习次数</span><span>{rating?.rep_count ?? 0}</span></div>
         </div>
       </aside>
+      <TabBar active={TAB_OF_VIEW[view]} onChange={switchTab} />
       <div className={`toast ${toast ? 'show' : ''}`}>{toast}</div>
     </div>
   );
@@ -603,23 +691,8 @@ function OutputView({ showToast }: { showToast: (m: string) => void }) {
   const [ev, setEv] = useState<import('./api').OutputEvaluation | null>(null);
   const [busy, setBusy] = useState(false);
   const [due, setDue] = useState<[string,string,string][]>([]);
-  const [listening, setListening] = useState(false);
   useEffect(() => { api.dueSentences(5).then(setDue).catch(() => {}); }, []);
   const situation = SITUATIONS[idx];
-
-  const toggleListen = async () => {
-    if (!listening) {
-      try { await api.asrStart('en-US'); setListening(true); showToast('正在聆听，说完点「停止」'); }
-      catch (e) { showToast('语音启动失败：' + String(e)); }
-    } else {
-      setListening(false);
-      try {
-        const t = await api.asrStop();
-        if (t) setText(prev => prev ? prev + ' ' + t : t);
-        else showToast('没听清，请再试一次');
-      } catch (e) { showToast('语音转写失败：' + String(e)); }
-    }
-  };
 
   const submit = async (useAi: boolean) => {
     if (text.trim().length < 3) { showToast('请先写一句英文'); return; }
@@ -648,12 +721,9 @@ function OutputView({ showToast }: { showToast: (m: string) => void }) {
         <p>{situation}</p>
         <textarea className="field" style={{ height: 90, padding: 12, marginTop: 12, width: '100%' }}
           placeholder="用英文说出你的回应…" value={text} onChange={e => setText(e.target.value)} />
-        <div className="btn-row">
-          <button className={'btn' + (listening ? ' primary' : '')} onClick={toggleListen}
-            title="用麦克风说英文，转成文字填入上方输入框（首次使用需授权麦克风与语音识别）">
-            {listening ? '■ 停止并转写' : '🎤 语音输入'}
-          </button>
-        </div>
+        <p className="tiny" style={{ margin: '8px 0 0', padding: '8px 10px', background: 'var(--surface-2)', borderRadius: 8 }}>
+          使用手机输入法的语音输入功能更方便。
+        </p>
         <div className="btn-row">
           <button className="btn" disabled={busy} onClick={() => submit(false)}>本地评分</button>
           <button className="btn primary" disabled={busy} onClick={() => submit(true)} title="需配置 AI 服务，失败自动降级本地">AI 评分</button>
