@@ -651,7 +651,7 @@ function ReadView({ showToast }: { showToast: (m: string) => void }) {
     <>
       <div className="card">
         <div className="read-toolbar">
-          <input className="field" style={{ width: 200 }} placeholder="主题（可选，中英文均可）" value={theme}
+          <input className="field" placeholder="主题（可选，中英文均可）" value={theme}
             onChange={e => setTheme(e.target.value)} />
           <button className="btn" disabled={loading} onClick={() => load(false)}>换一篇</button>
           <button className="btn" disabled={loading} onClick={() => load(true)} title="需配置 AI 服务，失败自动降级本地">AI 生成</button>

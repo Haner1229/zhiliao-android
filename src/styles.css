@@ -154,8 +154,9 @@ h3.section { font-size: 15px; font-weight: 600; margin: 28px 0 10px; }
 .hl.new { background: var(--reveal-soft); color: var(--reveal); }
 .score-row { display: flex; align-items: center; gap: 18px; margin-top: 14px; }
 .score-ring { width: 72px; height: 72px; border-radius: 50%; border: 6px solid var(--accent); display: grid; place-items: center; font-size: 20px; font-weight: 600; flex: none; }
-.read-toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
-.read-toolbar .field { flex: 1; min-width: 120px; width: auto; }
+.read-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+/* 主题输入框独占一行；换一篇 / AI生成 / 说明文字另起一行 */
+.read-toolbar .field { flex: 0 0 100%; width: 100%; min-width: 0; }
 .read-toolbar .tiny { flex: none; white-space: nowrap; }
 .lookup-card { margin-top: 14px; padding: 16px 18px; border: 1px solid var(--separator); border-radius: 12px; background: var(--card); box-shadow: 0 4px 14px rgba(0,0,0,.06); }
 .lookup-card p { margin: 6px 0; font-size: 13px; }
@@ -238,8 +239,18 @@ h3.section { font-size: 15px; font-weight: 600; margin: 28px 0 10px; }
   .content-inner { max-width: 100%; }
   .tabbar { height: calc(60px + env(safe-area-inset-bottom)); }
   .tabbar-item { font-size: 12px; }
-  /* 触控目标：≥44px */
-  .btn, .speak-btn, .mode-btn, .nav-item, .segbar button, .tabbar-item { min-height: 44px; }
+  /* 所有常规按钮的矩形高度统一为 44px（移动端触控标准） */
+  .btn, .speak-btn, .family-toggle, .binary-btn, .segbar button,
+  .choice, .mode-btn, .tabbar-item { min-height: 44px; }
+  .btn, .speak-btn, .family-toggle, .binary-btn,
+  .stepper button, .segmented button, .segbar button { height: 44px; }
+  /* 步进器与分段控件的外框也统一为 44px，按钮撑满容器 */
+  .stepper, .segmented { height: 44px; padding: 0; align-items: stretch; }
+  .stepper button, .segmented button { height: 100%; }
+  .stepper button { width: 40px; }
+  /* 行内小按钮以 44px 为最小高度，内容较长时允许撑高 */
+  .inline-toggle { min-height: 44px; padding-top: 0; padding-bottom: 0; }
+  .article-translation .inline-toggle { padding: 0 12px; }
   /* 全局字号放大一档 */
   body { font-size: 15px; }
   .page-title { font-size: 27px; }
@@ -247,12 +258,12 @@ h3.section { font-size: 15px; font-weight: 600; margin: 28px 0 10px; }
   .card { border-radius: 14px; padding: 16px; }
   .btn { font-size: 14px; }
   .field { font-size: 15px; height: 44px; }
-  /* 分段控件字号放大 */
-  .segmented button { font-size: 13px; height: 34px; }
-  /* 说明文字与按钮挤在一起时，控件另起一行并左对齐 */
+  /* 分段控件字号放大（高度统一由上方按钮规则控制为 44px） */
+  .segmented button { font-size: 13px; }
+  /* 说明文字与按钮挤在一起时，控件另起一行并右对齐 */
   .set-row { flex-wrap: wrap; row-gap: 10px; }
   .set-row > :first-child { flex-basis: 100%; }
-  .set-row > :last-child { margin-left: 0; }
+  .set-row > :last-child { margin-left: auto; }
   .set-row label { font-size: 15px; }
   .set-row small { font-size: 12px; }
   .set-row .btn-row { flex-wrap: wrap; margin-top: 0; }
