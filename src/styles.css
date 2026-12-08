@@ -248,6 +248,8 @@ h3.section { font-size: 15px; font-weight: 600; margin: 28px 0 10px; }
   .stepper, .segmented { height: 44px; padding: 0; align-items: stretch; }
   .stepper button, .segmented button { height: 100%; }
   .stepper button { width: 40px; }
+  /* 数字在步进器框内水平+垂直居中：stretch 后需显式 flex 居中，否则文字堆在顶部 */
+  .stepper span { display: flex; align-items: center; justify-content: center; height: 100%; flex: 1; }
   /* 行内小按钮以 44px 为最小高度，内容较长时允许撑高 */
   .inline-toggle { min-height: 44px; padding-top: 0; padding-bottom: 0; }
   .article-translation .inline-toggle { padding: 0 12px; }
