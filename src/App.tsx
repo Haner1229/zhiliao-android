@@ -11,7 +11,7 @@ const TAB_OF_VIEW: Record<View, TabKey> = {
   today: 'study', learn: 'study', train: 'study',
   read: 'apply', output: 'apply', settings: 'mine',
 };
-const TAB_LABEL: Record<TabKey, string> = { study: '学习', apply: '应用', mine: '我的' };
+const TAB_LABEL: Record<TabKey, string> = { study: '学习', apply: '应用', mine: '设置' };
 const TAB_ICON: Record<TabKey, string> = {
   study: 'M4 5h16v14H4zM8 9h8M8 13h6',
   // 展开的书（book-open）：中缝 + 左右两页
@@ -281,7 +281,7 @@ export default function App() {
 
       <div className="main">
         <div className="titlebar">
-          <h1>{{today:'知了',learn:'卡片',train:'训练',read:'阅读',output:'输出',settings:'我的'}[view]}</h1>
+          <h1>{{today:'今日',learn:'卡片',train:'训练',read:'阅读',output:'输出',settings:'设置'}[view]}</h1>
           <div className="spacer" />
         </div>
         <div className="mobile-seg">
@@ -335,7 +335,6 @@ function TodayView({ today, go }: { today: TodayInfo | null; go: (v: View) => vo
   return (
     <>
       <h2 className="page-title">今天</h2>
-      <p className="sub">按能力阶段递进 · 阶段代号不出现在学习界面</p>
       <div className="card">
         <div className="progress-head">
           <span className="progress-big">{Math.round((today?.progress ?? 0) * 100)}%</span>
@@ -641,7 +640,6 @@ function ReadView({ showToast }: { showToast: (m: string) => void }) {
   return (
     <>
       <h2 className="page-title">阅读</h2>
-      <p className="sub">优先用已掌握的词汇 · 点击高亮词查询</p>
       <div className="card">
         <div className="read-toolbar">
           <input className="field" style={{ width: 200 }} placeholder="主题（可选，中英文均可）" value={theme}
@@ -714,7 +712,6 @@ function OutputView({ showToast }: { showToast: (m: string) => void }) {
   return (
     <>
       <h2 className="page-title">输出</h2>
-      <p className="sub">用英文回应 · 把认识变成会用</p>
       <div className="card">
         <div className="read-toolbar">
           <span className="tiny">情境 {idx + 1}/{SITUATIONS.length}</span>
@@ -857,7 +854,6 @@ function SettingsView({ showToast, appearance, changeAppearance }: {
   return (
     <>
       <h2 className="page-title">设置</h2>
-      <p className="sub">偏好与 AI 服务库</p>
       <div className="card">
         <div className="set-row"><div><label>每日新词上限</label><small>先还清到期复习卡，再注入新词</small></div>
           <div className="stepper"><button onClick={() => { const v=Math.max(5,limit-5); setLimit(v); api.setSetting('daily_new_limit', String(v)).catch(()=>{}); }}>−</button><span>{limit}</span><button onClick={() => { const v=Math.min(50,limit+5); setLimit(v); api.setSetting('daily_new_limit', String(v)).catch(()=>{}); }}>+</button></div></div>
